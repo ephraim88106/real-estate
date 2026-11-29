@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 498,
+    url: 'article_20261129_1_usmortgage_v2.html',
+    category: '해외',
+    title: '모기지 7.5% 쇼크, 美 주택거래 16년 만에 최저…집이 안 팔리는 미국이 한국에 보내는 경고',
+    summary: '미국 10월 기존주택 판매가 연율 375만 채로 2010년 이후 최저를 기록했다. 30년 모기지 금리가 7%대로 오르며 재고는 5.1개월분까지 쌓였다. 거래 절벽이 한국 투자자와 국내 금리에 주는 시사점을 분석한다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-11-29',
+    title_en: 'Mortgage Rates Near 7.5% Push US Home Sales to a 16-Year Low: What It Means for Korea',
+    summary_en: 'US existing-home sales fell to an annualized 3.75 million in October, the lowest since 2010, as 30-year mortgage rates climbed above 7%. Inventory has reached 5.1 months of supply. We analyze the implications for Korean investors and domestic rates.'
+  },
+  {
+    id: 497,
+    url: 'article_20261129_2_splitmarket_v2.html',
+    category: '칼럼',
+    title: '서울 집값 91주째 상승인데 강남은 13주째 하락…‘양극화 장세’가 말하는 진짜 신호',
+    summary: '서울 아파트값은 91주 연속 올랐지만 상승폭은 3주째 둔화됐고 강남·서초는 13주째 하락했다. 건산연의 2027년 전망과 함께 풍선 효과와 전세 방어력, 공급계획 이행 문제를 짚는다.',
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-11-29',
+    title_en: 'Seoul Prices Up 91 Weeks Straight While Gangnam Falls for 13: Reading the Polarized Market',
+    summary_en: 'Seoul apartment prices rose for a 91st straight week, but gains slowed for three weeks and Gangnam and Seocho fell for 13. With the CERIK 2027 outlook, we examine spillover demand, jeonse support and supply delivery.'
+  },
+  {
     id: 496,
     url: 'article_20261129_1_far-bcr-difference_v2.html',
     category: '칼럼',
