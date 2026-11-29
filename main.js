@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 496,
+    url: 'article_20261129_1_far-bcr-difference_v2.html',
+    category: '칼럼',
+    title: '건폐율 용적률 얼마까지 가능한가 — 용도지역별 상한과 연면적에서 빠지는 면적',
+    summary: '건폐율은 건축면적, 용적률은 연면적을 대지면적으로 나눈 비율이다. 건축법 시행령상 용적률 산정에서 빠지는 지하층·부속 주차장 면적, 국토계획법 시행령의 용도지역별 상한, 서울 조례 수치(1종 150%·2종 200%·3종 250%)와 계산 순서를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-11-29',
+    title_en: 'Building Coverage vs. Floor Area Ratio in Korea: Zoning Limits and Areas Excluded from Gross Floor Area',
+    summary_en: 'Building coverage divides footprint by site area; floor area ratio divides total floor area by site area. We explain excluded basement and accessory parking areas, zoning limits under the national decree, and Seoul ordinance figures with a worked calculation.'
+  },
+  {
     id: 495,
     url: 'article_20261128_1_redevelopment_v2.html',
     category: '재개발',
