@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 499,
+    url: 'article_20261130_1_trade-volume-stat-gap_v2.html',
+    category: '시장동향',
+    title: '거래량 통계 뜻 — 신고일·계약일 집계 범위와 해제 거래 반영 여부',
+    summary: '국토교통부·한국부동산원 거래량은 신고일, 서울시 부동산정보광장은 계약일 기준으로 집계한다. 신고 기한 30일 때문에 월 경계에서 최대 한 달 시차가 생기고, 신고일 기준 통계는 해제된 계약이 남을 수 있다. 거래량 수치를 읽는 순서를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-11-30',
+    title_en: 'What Housing Transaction Volume Statistics Mean: Report-Date vs Contract-Date Counts and Cancelled Deals',
+    summary_en: 'MOLIT and the Korea Real Estate Board count transactions by report date, while Seoul City counts by contract date. The 30-day reporting window shifts deals across months by up to a month, and cancelled contracts can remain in report-date figures. We explain how to read volume data.'
+  },
+  {
     id: 498,
     url: 'article_20261129_1_usmortgage_v2.html',
     category: '해외',

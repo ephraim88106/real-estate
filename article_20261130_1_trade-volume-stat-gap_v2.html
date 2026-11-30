@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>거래량 통계 뜻 — 신고일·계약일 집계 범위와 해제 거래 반영 여부</title>
+<meta name="google-adsense-account" content="ca-pub-9118774019383180">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9118774019383180" crossorigin="anonymous"></script>
+<meta name="description" content="주택 거래량은 집계 기준에 따라 수치가 달라진다. 국토교통부·한국부동산원은 신고일, 서울시는 계약일 기준이고 신고 기한 30일만큼 월 경계가 어긋난다. 해제 거래와 사후 수정까지 읽는 순서를 정리했다.">
+<meta name="keywords" content="주택 거래량 통계, 신고일 기준, 계약일 기준, 거래량 집계 차이, 부동산원 거래량, 서울시 부동산정보광장, 거래 해제">
+<link rel="canonical" href="https://realestate.ephseed.com/article_20261130_1_trade-volume-stat-gap_v2">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://realestate.ephseed.com/article_20261130_1_trade-volume-stat-gap_v2">
+<meta property="og:title" content="거래량 통계 뜻 — 신고일·계약일 집계 범위와 해제 거래 반영 여부">
+<meta property="og:description" content="주택 거래량은 집계 기준에 따라 수치가 달라진다. 국토교통부·한국부동산원은 신고일, 서울시는 계약일 기준이고 신고 기한 30일만큼 월 경계가 어긋난다. 해제 거래와 사후 수정까지 읽는 순서를 정리했다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --primary: #0D2B55;
+    --accent: #1A4D8F;
+    --accent-light: #e8f0fa;
+    --accent-mid: #4f7fc0;
+    --text: #1a1a2e;
+    --text-muted: #555;
+    --bg: #f8f9fa;
+    --white: #fff;
+    --border: #e0e0e0;
+    --gold: #F4A52D;
+  }
+  body { font-family: 'Noto Sans KR', sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; font-size: 16px; }
+
+  /* Header */
+  header { background: var(--primary); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 12px rgba(0,0,0,0.3); }
+  .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; height: 60px; }
+  .logo { font-family: 'Noto Serif KR', serif; font-size: 1.4rem; font-weight: 700; color: #fff; text-decoration: none; }
+  .logo span { color: var(--gold); }
+  nav { display: flex; gap: 24px; }
+  nav a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; }
+  nav a:hover { color: var(--gold); }
+  @media (max-width: 768px) { nav { display: none; } .logo { font-size: 1.1rem; } }
+
+  /* Hero */
+  .hero { background: linear-gradient(135deg, #0D2B55 0%, #1A4D8F 55%, #0D2B55 100%); padding: 60px 20px; }
+  .hero-inner { max-width: 900px; margin: 0 auto; }
+  .category-tag { display: inline-block; background: var(--accent); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 14px; border-radius: 20px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 18px; }
+  .hero h1 { font-family: 'Noto Serif KR', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 900; color: #fff; line-height: 1.4; margin-bottom: 18px; }
+  .hero .subtitle { color: rgba(255,255,255,0.85); font-size: 1rem; margin-bottom: 24px; }
+  .hero-meta { display: flex; gap: 20px; color: rgba(255,255,255,0.7); font-size: 0.82rem; flex-wrap: wrap; }
+  .hero-meta span::before { content: '📅 '; }
+  .hero-meta .author::before { content: '✍️ '; }
+
+  /* Layout */
+  .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; display: grid; grid-template-columns: 1fr 300px; gap: 40px; }
+  @media (max-width: 1000px) { .container { grid-template-columns: 1fr; } }
+
+  /* Article */
+  article h2 { font-family: 'Noto Serif KR', serif; font-size: 1.5rem; font-weight: 700; margin: 36px 0 16px; border-left: 4px solid var(--accent); padding-left: 16px; color: var(--primary); }
+  article p { margin-bottom: 18px; color: #333; line-height: 1.9; }
+  article ul { margin: 16px 0 20px 20px; }
+  article ul li { margin-bottom: 10px; color: #333; }
+  article ul li strong { color: var(--primary); }
+
+  /* Data Box */
+  .data-box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0; }
+  @media (max-width: 600px) { .data-box { grid-template-columns: 1fr; } }
+  .data-card { background: var(--accent-light); border: 1px solid var(--accent); border-radius: 10px; padding: 20px; text-align: center; }
+  .data-card .num { font-size: 1.8rem; font-weight: 700; color: var(--accent); font-family: 'Noto Serif KR', serif; }
+  .data-card .label { font-size: 0.82rem; color: var(--text-muted); margin-top: 6px; line-height: 1.4; }
+
+  /* Quote Box */
+  .quote-box { background: var(--accent-light); border-left: 5px solid var(--accent); padding: 24px 28px; margin: 28px 0; border-radius: 0 10px 10px 0; }
+  .quote-box p { font-family: 'Noto Serif KR', serif; font-style: italic; color: #0d2b55; font-size: 1.05rem; line-height: 1.8; margin: 0; }
+  .quote-box cite { display: block; margin-top: 12px; font-size: 0.82rem; color: var(--accent); font-style: normal; font-weight: 600; }
+
+  /* Insight Box */
+  .insight-box { background: #f1f6fc; border: 2px solid var(--accent); border-radius: 10px; padding: 24px; margin: 28px 0; }
+  .insight-box h3 { color: var(--accent); font-size: 1rem; font-weight: 700; margin-bottom: 14px; }
+  .insight-box ul { margin-left: 18px; }
+  .insight-box li { margin-bottom: 8px; font-size: 0.95rem; }
+
+  /* Warning Box */
+  .warning-box { background: #fff8e1; border: 2px solid #f4a52d; border-radius: 10px; padding: 20px; margin: 24px 0; }
+  .warning-box h3 { color: #b07a00; font-size: 0.95rem; margin-bottom: 10px; }
+  .warning-box p { color: #7a5500; font-size: 0.9rem; margin: 0; }
+
+  /* Disclaimer */
+  .disclaimer { background: #f5f5f5; border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-top: 40px; font-size: 0.82rem; color: #777; line-height: 1.7; }
+
+  /* Hashtags */
+  .hashtags { margin: 24px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .hashtag { background: var(--accent-light); color: var(--accent); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+
+  /* Sidebar */
+  .sidebar { }
+  .sidebar-widget { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 22px; margin-bottom: 24px; }
+  .sidebar-widget h3 { font-size: 0.95rem; font-weight: 700; color: var(--primary); margin-bottom: 14px; border-bottom: 2px solid var(--accent); padding-bottom: 8px; }
+  .sidebar-widget ul { list-style: none; }
+  .sidebar-widget ul li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.88rem; color: #444; }
+  .sidebar-widget ul li:last-child { border-bottom: none; }
+  .sidebar-widget ul li::before { content: '▸ '; color: var(--accent); font-size: 0.75rem; }
+  .sidebar-widget ul li a { color: #444; text-decoration: none; }
+  .sidebar-widget ul li a:hover { color: var(--accent); }
+  .summary-bullet { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 0.88rem; }
+  .summary-bullet .dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; margin-top: 7px; flex-shrink: 0; }
+
+  /* Table */
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.88rem; }
+  th { background: var(--accent); color: white; padding: 10px 12px; text-align: left; }
+  td { padding: 10px 12px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f9f9f9; }
+
+  /* Fixed sidebar ad */
+  .fixed-sidebar-ad { position: fixed; top: 150px; right: 20px; z-index: 1000; }
+  @media (max-width: 1400px) { .fixed-sidebar-ad { display: none; } }
+
+  footer { background: var(--primary); color: rgba(255,255,255,0.75); padding: 40px 20px; text-align: center; font-size: 0.85rem; }
+  footer .footer-logo { font-family: 'Noto Serif KR', serif; font-size: 1.2rem; color: white; margin-bottom: 10px; }
+  footer .footer-logo span { color: var(--gold); }
+</style>
+<body>
+
+<div class="fixed-sidebar-ad">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-vH50HcSMSOmwFD8o"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+<div style="display: flex; justify-content: center; background: #fff; padding: 10px 0; border-bottom: 1px solid #eee;">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-c1XP1iKah32kfdAU"
+    data-ad-width="728"
+    data-ad-height="90"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">부동산<span>인사이트</span></a>
+    <nav>
+      <a href="#">시장동향</a>
+      <a href="#">정책·규제</a>
+      <a href="#">투자분석</a>
+      <a href="#">법률·세금</a>
+      <a href="#">칼럼</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="category-tag">시장동향</span>
+    <h1>거래량 통계 뜻<br>신고일·계약일 집계 범위와 해제 거래 반영 여부</h1>
+    <p class="subtitle">같은 달 거래량도 부동산원·국토부는 신고일, 서울시 부동산정보광장은 계약일로 센다 · 신고 기한 30일 때문에 월 경계에서 최대 한 달 시차가 생긴다</p>
+    <div class="hero-meta">
+      <span>2026년 11월 30일</span>
+      <span class="author">부동산인사이트 편집팀</span>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <article>
+    <div class="data-box">
+      <div class="data-card"><div class="num">30일</div><div class="label">매매계약 신고 기한 · 계약일과 신고일이 한 달 가까이 벌어질 수 있다</div></div>
+      <div class="data-card"><div class="num">최대 1개월</div><div class="label">신고일 기준과 계약일 기준의 월 경계 시차 (4월 25일 계약, 5월 1일 신고 → 집계월이 갈린다)</div></div>
+      <div class="data-card"><div class="num">1만 2,803건</div><div class="label">2020년 서울 아파트 매매 거래량 부동산원 9만 3,784건 vs 서울시 8만 981건 차이</div></div>
+    </div>
+    <p>"이번 달 서울 아파트 거래량이 몇 건"이라는 뉴스를 보고 실거래가 공개시스템이나 서울시 부동산정보광장에서 직접 세어 보면 숫자가 맞지 않는 경우가 많다. 통계가 틀려서가 아니라 거래를 '어느 날짜'에 세느냐가 다르기 때문이다. 같은 RTMS(부동산 거래 관리 시스템) 자료를 쓰는데도 기관마다 월별 거래량이 갈린다.</p>
+    <p>헷갈리는 지점은 세 가지다. 첫째, 계약일로 세는지 신고일로 세는지. 둘째, 계약이 해제된 거래가 통계에 남는지 빠지는지. 셋째, 막 발표된 수치가 나중에 얼마나 바뀌는지. 이 세 가지를 알면 "거래량 급증", "거래 절벽" 같은 제목 앞에서 숫자를 해석하는 속도가 달라진다.</p>
+    <p>이 글은 국토교통부 월간 주택통계 보도자료와 한국부동산원 통계 안내, 서울시 부동산정보광장 설명, 관련 언론 보도를 바탕으로 2026년 11월 현재 거래량 통계를 읽는 순서를 정리한다. 특정 달의 시황을 전망하는 글이 아니라 통계 읽는 법을 다룬다.</p>
+    <h2>신고일 기준과 계약일 기준: 같은 거래가 다른 달에 잡힌다</h2>
+    <p>주택 매매계약은 계약 체결일로부터 30일 이내에 신고해야 한다(부동산 거래신고 등에 관한 법률). 이 기한 때문에 계약서에 적힌 날짜와 신고가 접수된 날짜 사이에 시차가 생긴다. 국토교통부 월간 주택통계와 한국부동산원 통계는 신고일을 기준으로 해당 월에 신고된 거래를 센다. 반대로 서울시 부동산정보광장은 계약서상 계약일을 기준으로 집계한다.</p>
+    <p>예를 들어 4월 25일에 계약서를 쓰고 5월 1일에 신고했다면 서울시 통계에서는 4월 거래, 부동산원·국토부 통계에서는 5월 거래가 된다. 신고 기한이 30일이므로 이론상 월별 오차는 최대 한 달 정도다. 계약 후 60일 안에 신고하던 2020년 2월까지는 이 시차가 더 컸고, 2020년 3월 신고 기한이 30일로 줄면서 좁아졌다.</p>
+    <table>
+      <thead><tr><th>구분</th><th>국토부·한국부동산원</th><th>서울시 부동산정보광장</th></tr></thead>
+      <tbody>
+        <tr><td>집계 기준일</td><td>신고일</td><td>계약일</td></tr>
+        <tr><td>4월 25일 계약, 5월 1일 신고</td><td>5월 거래</td><td>4월 거래</td></tr>
+        <tr><td>속보성</td><td>해당 월 말 직후 공표 가능</td><td>신고가 쌓이며 과거 월 수치가 계속 늘어남</td></tr>
+        <tr><td>공식성</td><td>공식 통계</td><td>참고 자료로 안내</td></tr>
+      </tbody>
+    </table>
+    <p>서울시는 부동산정보광장에 거래량 정보가 참고 자료이며 공식 통계는 부동산원 통계라고 안내하고 있다. 어느 쪽이 맞고 틀리다기보다 용도가 다르다고 보는 편이 정확하다. 신고일 기준은 "그 달에 시장에 들어온 신고 건수"를 빨리 보여 주고, 계약일 기준은 "실제로 거래가 이뤄진 시점"에 더 가깝다.</p>
+    <div class="quote-box">
+      <p>거래량은 하나의 숫자가 아니다. 어느 날짜를 기준으로 센 숫자인지 확인하기 전에는 두 달의 거래량을 비교할 수 없다.</p>
+      <cite>— 거래량 통계를 읽는 첫 번째 규칙</cite>
+    </div>
+    <h2>실제 수치로 본 차이: 2020년 서울 사례</h2>
+    <p>보도에 따르면 2020년 서울 아파트 매매 거래량은 한국부동산원 기준 9만 3,784건, 서울시 기준 8만 981건으로 1만 2,803건 차이가 났다. 2021년 11월 거래를 다룬 2022년 1월 보도에서는 부동산원 2,305건, 서울시 1,371건으로 격차가 더 크게 벌어졌다. 후자는 보도 시점에 서울시 쪽 계약일 기준 수치에 아직 신고되지 않은 계약이 다 들어오지 않았기 때문이다.</p>
+    <p>이 사례에서 얻을 교훈은 두 가지다. 연간 합계처럼 긴 기간에서는 신고 시차가 상당 부분 상쇄되어야 하는데도 차이가 크게 남는 경우가 있어, 집계 기준 하나만으로 격차를 다 설명하기는 어렵다는 점이다. 또 하나는 가장 최근 달의 계약일 기준 수치는 항상 실제보다 적게 보인다는 점이다. 아직 신고되지 않은 계약이 남아 있기 때문이다.</p>
+    <h2>해제 거래는 통계에 어떻게 남는가</h2>
+    <p>신고된 계약이 나중에 해제되는 경우가 있다. 실거래가 공개시스템은 거래의 해제 여부와 해제사유 발생일을 함께 공개한다. 반면 한국부동산원 관계자는 부동산원 통계가 해당 월에 신고된 모든 계약을 집계하는 방식이며 계약 취소분을 반영하지 않아 실거래와 차이가 날 수 있다고 설명한 바 있다.</p>
+    <p>정리하면 신고일 기준 통계의 거래량은 "그 달에 신고된 계약 수"이지 "끝까지 유지된 거래 수"가 아니다. 거래가 급증했다가 해제가 뒤따르는 국면에서는 통계 수치와 실제 성사된 거래 사이의 간격이 벌어질 수 있다. 해제 건이 월별 통계에서 어떻게 차감되는지는 통계 작성 기관의 설명 자료로 따로 확인해야 한다.</p>
+    <div class="warning-box">
+      <h3>⚠️ 최근 달 수치는 잠정치로 읽는다</h3>
+      <p>계약일 기준 통계는 신고 기한(30일)이 지나야 그 달 수치가 거의 확정된다. 이번 달·지난달 계약일 기준 거래량을 앞선 달과 단순 비교하면 감소한 것처럼 보이는 착시가 생긴다.</p>
+    </div>
+    <h2>월간 통계를 읽는 순서</h2>
+    <p>국토교통부는 매월 말 전후로 주택 매매거래량(신고일 기준)을 공표한다. 예를 들어 2024년 7월 주택 매매거래량은 신고일 기준 6만 8,296건으로 발표됐다. 세부 수치는 한국부동산원 부동산통계시스템(R-ONE)과 국토부 실거래가 공개누리집에서 지역·유형별로 확인할 수 있다.</p>
+    <ul>
+      <li><strong>1단계 — 기준일 확인:</strong> 기사나 보고서의 거래량이 신고일 기준인지 계약일 기준인지 먼저 본다.</li>
+      <li><strong>2단계 — 대상 확인:</strong> 아파트만 센 것인지 아파트·연립·단독을 합친 주택 전체인지 확인한다.</li>
+      <li><strong>3단계 — 기간 확인:</strong> 비교 대상이 같은 기준일의 같은 길이 기간인지 본다. 전월 대비 증감은 신고 시차의 영향을 받는다.</li>
+      <li><strong>4단계 — 해제 여부 확인:</strong> 이상하게 튄 달은 이후 해제 건이 늘었는지 실거래가 공개시스템에서 본다.</li>
+      <li><strong>5단계 — 같은 계열로 비교:</strong> 부동산원 수치는 부동산원 수치끼리, 서울시 수치는 서울시 수치끼리 비교한다.</li>
+    </ul>
+    <div class="quote-box">
+      <p>두 기관의 거래량이 다르다는 사실보다, 어떤 기준으로 센 숫자인지 밝히지 않은 비교가 더 위험하다.</p>
+      <cite>— 통계 해석의 원칙</cite>
+    </div>
+    <h2>제도 평가와 전망</h2>
+    <p>신고 기한이 60일에서 30일로 줄어든 이후 신고일 기준과 계약일 기준 사이의 시차는 줄었지만 없어지지는 않았다. 거래 정보가 시장 판단의 근거가 되는 만큼 어떤 날짜로 센 숫자인지를 통계표 머리에 분명히 적는 관행이 중요해졌다. 한편 계약일 기준 통계는 최근 달이 항상 낮게 나오는 구조적 한계가 있어, 속보와 확정치를 구분해 보는 것이 필요하다.</p>
+    <p>실거래가 공개시스템이 해제 여부와 해제사유 발생일을 공개하는 것은 통계 해석을 보완하는 장치다. 다만 통계 수치 자체에 해제를 어떻게 반영하는지는 기관별로 설명 수준이 다르다. 거래량을 투자 판단에 쓰려는 독자라면 헤드라인 숫자보다 통계 작성 기준 설명부터 읽는 습관이 안전하다.</p>
+    <h2>실수요자·투자자를 위한 시사점</h2>
+    <div class="insight-box">
+      <h3>✅ 거래량 수치를 볼 때 확인할 것 (2026년 11월 기준)</h3>
+      <ul>
+        <li><strong>기준일부터 본다:</strong> 신고일 기준인지 계약일 기준인지에 따라 같은 달의 숫자가 달라진다.</li>
+        <li><strong>최근 달은 잠정치다:</strong> 계약일 기준 최근 한두 달은 신고가 덜 들어와 실제보다 적게 보인다.</li>
+        <li><strong>월 경계에 주의한다:</strong> 월말 계약이 다음 달 신고로 잡히면 월별 증감이 과장될 수 있다.</li>
+        <li><strong>해제 건을 확인한다:</strong> 거래량이 튄 단지는 실거래가 공개시스템에서 해제 여부를 확인한다.</li>
+        <li><strong>비교는 같은 계열로 한다:</strong> 부동산원과 서울시 수치를 섞어 증감률을 계산하지 않는다.</li>
+        <li><strong>대상 범위를 맞춘다:</strong> 아파트만인지 주택 전체인지 확인하고 같은 범위끼리 본다.</li>
+      </ul>
+    </div>
+    <h2>결론</h2>
+    <p>주택 거래량 통계의 차이는 대부분 '신고일이냐 계약일이냐'에서 나온다. 국토부·부동산원은 신고일, 서울시는 계약일로 세고, 신고 기한 30일만큼 월 경계가 어긋난다. 신고 후 해제된 계약이 신고일 기준 통계에 남을 수 있다는 점까지 알면 거래량 기사를 훨씬 차분하게 읽을 수 있다.</p>
+    <p>핵심은 숫자 하나가 아니라 숫자를 만든 기준을 함께 보는 것이다. 기준일, 대상, 기간, 해제 여부 네 가지를 확인한 뒤에야 "늘었다"와 "줄었다"를 말할 수 있다.</p>
+    <div class="hashtags">
+      <span class="hashtag">#거래량통계</span><span class="hashtag">#신고일기준</span><span class="hashtag">#계약일기준</span><span class="hashtag">#실거래가</span><span class="hashtag">#한국부동산원</span><span class="hashtag">#거래해제</span>
+    </div>
+    <div class="disclaimer">
+      <strong>⚠️ 면책 고지</strong><br>
+      본 기사는 국토교통부 월간 주택통계 보도자료, 한국부동산원 통계 안내, 서울시 부동산정보광장 안내와 관련 언론 보도(뉴시스·디지털타임스 등)를 바탕으로 2026년 11월 현재 정보를 해설한 것이다. 통계 작성 방식과 수치는 기관 사정에 따라 바뀔 수 있으며, 인용한 과거 수치는 보도 당시 기준이다. 투자 판단의 근거가 아니며 정확한 최신 수치는 R-ONE과 실거래가 공개시스템에서 직접 확인해야 한다.
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-widget">
+      <h3>📌 핵심 요약</h3>
+      <div class="summary-bullet"><div class="dot"></div><div>국토부·한국부동산원은 신고일, 서울시 부동산정보광장은 계약일 기준 집계</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>신고 기한 30일 때문에 월 경계에서 최대 1개월 시차</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>신고일 기준 통계는 해제된 계약이 남을 수 있다</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>계약일 기준 최근 달 수치는 신고가 덜 들어와 잠정치</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>비교는 반드시 같은 기준 계열끼리</div></div>
+    </div>
+    <div class="sidebar-widget">
+      <h3>🔗 관련 기사</h3>
+      <ul>
+        <li><a href="article_20261102_1_trade-report-deadline_v2.html">매매 거래신고 시기 — 계약일 30일과 지연신고 과태료 구간</a></li>
+        <li><a href="article_20260810_1_actual_price_v2.html">실거래가 조회 방법 — 국토부 공개시스템 이용법과 호가와의 차이</a></li>
+        <li><a href="article_20261005_1_price_index_difference_v2.html">한국부동산원 KB 주택가격지수 차이 — 조사 방식과 표본 규모 비교</a></li>
+        <li><a href="article_20261116_1_supply-demand-index_v2.html">매매수급지수 뜻 — 부동산원 산출식과 KB 매수우위지수 해석</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-widget">
+      <h3>🧭 집계 기준 비교</h3>
+      <table style="font-size:0.8rem;">
+        <thead><tr><th>기관</th><th>기준일</th></tr></thead>
+        <tbody>
+          <tr><td>국토교통부</td><td>신고일</td></tr>
+          <tr><td>한국부동산원</td><td>신고일</td></tr>
+          <tr><td>서울시 부동산정보광장</td><td>계약일</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <div class="footer-logo">부동산<span>인사이트</span></div>
+  <p style="margin-top:8px;">© 2026 부동산인사이트. 본 콘텐츠의 무단 전재 및 재배포를 금합니다.</p>
+  <p style="margin-top:6px; font-size:0.78rem;">본 사이트의 모든 정보는 투자 참고용이며 투자 손실에 대한 책임은 투자자 본인에게 있습니다.</p>
+</footer>
+
+</body>
+</html>
