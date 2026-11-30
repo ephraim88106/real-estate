@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 501,
+    url: 'article_20261130_1_market_v2.html',
+    category: '시장동향',
+    title: '서울 집값 1년 10개월 만의 ‘보합’ 신호…94주 연속 상승, 마침표 찍히나? 한강벨트까지 번진 하락',
+    summary: '11월 4주 서울 아파트값 상승률이 0.01%까지 내려오고 하락 자치구는 9곳으로 늘었다. 강남·강북 양극화 속에서 94주 연속 상승의 향방과 세 가지 시나리오를 분석한다.',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-11-30',
+    title_en: 'Seoul Home Prices Near Flat for First Time in 22 Months: Will the 94-Week Rise End as Declines Spread Along the Han River?',
+    summary_en: 'Seoul apartment prices rose just 0.01% in the fourth week of November, and nine districts posted declines. We analyze the Gangnam-Gangbuk divide and three scenarios for the 94-week streak.'
+  },
+  {
+    id: 500,
+    url: 'article_20261130_2_policy_v2.html',
+    category: '정책',
+    title: '공시가 현실화율 5년째 동결의 ‘착시’…보유세는 오히려 뛴다, 반포 84㎡ 단순계산 +621만원',
+    summary: '2027년 공동주택 현실화율이 69%로 5년 연속 동결됐지만 공정시장가액비율 인상 거론과 시세 상승으로 보유세 부담은 늘 수 있다. 양도세 중과 완화와 맞물린 정책 패키지를 평가한다.',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-11-30',
+    title_en: 'Official Price Ratio Frozen for a Fifth Year Is an Illusion: Holding Taxes May Still Rise',
+    summary_en: 'Korea froze the 2027 apartment price realization ratio at 69%, but higher market prices and a possible rise in the fair market value ratio could lift holding taxes. We assess the policy package.'
+  },
+  {
     id: 499,
     url: 'article_20261130_1_trade-volume-stat-gap_v2.html',
     category: '시장동향',
