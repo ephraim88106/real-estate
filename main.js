@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 504,
+    url: 'article_20261202_1_investment_v2.html',
+    category: '투자',
+    title: '경매 낙찰가율 100%인데 10건 중 8건 유찰…‘15억 이하’만 살아남은 서울 투자 지도',
+    summary: '10월 서울 아파트 낙찰률은 21.8%로 2014년 4월 이후 최저인 반면 낙찰가율은 100.1%를 지켰다. 15억 이하(103.6%)와 25억 초과(97.1%)로 갈린 가격대별 온도차와 투자자 체크포인트를 분석한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-02',
+    title_en: 'Auction Win-Price Ratio Holds at 100%, Yet 8 in 10 Fail: Seoul\'s Investment Map Splits at KRW 1.5 Billion',
+    summary_en: 'Seoul apartment auction success rate fell to 21.8% in October, the lowest since April 2014, while the win-price ratio held at 100.1%. We break down the gap between homes under KRW 1.5B (103.6%) and over KRW 2.5B (97.1%) and what investors should check.'
+  },
+  {
+    id: 503,
+    url: 'article_20261202_2_tokyo_v2.html',
+    category: '해외',
+    title: '도쿄 23구 신축 평균 1.79억엔…월세 50만엔에 2억엔 맨션, 한국인은 ‘역마진’을 사고 있나',
+    summary: '도쿄 23구 신축 맨션 평균가가 1억7925만엔으로 전년 대비 34.7% 올랐다. 2억엔 맨션의 표면수익률은 3%에 그치고 월 상환액이 월세를 웃돌 수 있으며, 일본의 외국인 취득 규제 논의도 변수다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-02',
+    title_en: 'Tokyo Condos Hit 179M Yen on Average: Are Korean Buyers Paying for Negative Carry?',
+    summary_en: 'The average new-condo price in Tokyo\'s 23 wards reached 179.25 million yen, up 34.7% year on year. A 200M-yen unit renting at 500,000 yen yields about 3% gross, and mortgage payments can exceed rent, while Japan weighs tighter rules for foreign buyers.'
+  },
+  {
     id: 502,
     url: 'article_20261201_1_newborn-special-loan_v2.html',
     category: '정책',
