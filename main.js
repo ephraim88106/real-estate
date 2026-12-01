@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 502,
+    url: 'article_20261201_1_newborn-special-loan_v2.html',
+    category: '정책',
+    title: '신생아 특례대출 자격 — 출산 2년 이내와 소득 1.3억·순자산 5.11억 상한',
+    summary: '신생아 특례대출(디딤돌·버팀목)은 대출 신청일 기준 2년 이내 출산, 부부합산 소득 1.3억 원(맞벌이 2억 원), 순자산 5.11억 원, 주택가격 9억 원·전용 85㎡ 이하 순으로 자격을 따진다. 네 관문의 확인 방법과 주의점을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-01',
+    title_en: 'Newborn Special Loan Eligibility: Birth Within 2 Years, Income and Net Asset Limits',
+    summary_en: 'Eligibility for the Newborn Special Loan is checked in four steps: a birth within two years of applying, household income (KRW 130M, or 200M for dual earners), net assets of KRW 511M, and a home priced at KRW 900M or less and 85 sq m or smaller.'
+  },
+  {
     id: 501,
     url: 'article_20261130_1_market_v2.html',
     category: '시장동향',
