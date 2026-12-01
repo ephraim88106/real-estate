@@ -118,7 +118,7 @@ def hub_card(p, key):
         f'  <div class="hub-partners coupang-partners-card" style="margin-top:32px;border:1px solid #e3e8ee;border-radius:12px;padding:18px;background:#fff;">\n'
         f'    <p style="font-size:11px;letter-spacing:.06em;color:#8a97a3;font-weight:600;margin:0 0 12px;">{CAPTION}</p>\n'
         f'    <a href="{esc(url)}" target="_blank" rel="nofollow sponsored noopener" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;text-decoration:none;color:inherit;">\n'
-        f'      <img src="{esc(img)}" alt="{esc(name)}" loading="lazy" style="flex:0 0 168px;max-width:100%;height:auto;border-radius:8px;display:block;">\n'
+        f'      <img src="{esc(img)}" alt="{esc(name)}" loading="lazy" style="flex:0 0 168px;width:168px;min-width:0;max-width:100%;height:auto;border-radius:8px;display:block;">\n'
         f'      <span style="flex:1 1 220px;min-width:0;">\n'
         f'        <span style="display:block;font-family:\'Noto Serif KR\',serif;font-size:1rem;font-weight:700;color:#12202e;line-height:1.45;margin-bottom:6px;">{esc(name)}</span>\n'
         f'        <span style="display:block;font-size:13px;color:#5b6672;line-height:1.6;">{esc(reason)}</span>\n'
