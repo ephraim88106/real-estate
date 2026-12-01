@@ -8,7 +8,8 @@ publish.py — 글을 추가한 뒤 딱 한 번 실행하면 되는 마무리 �
 이게 하는 일 (순서대로):
   1) ads_fix.py  — 광고가 빠진 페이지에 애드핏 유닛 주입
   2) seo_fix.py  — canonical·og·robots 메타 주입, sitemap.xml·robots.txt 재생성
-  3) 결과 요약 출력 (sitemap 개수 vs 실제 HTML 개수 대조)
+  3) coupang_cards.py — 전월세·입주 12편 + /lease/ 허브 쿠팡 카드 점검·갱신 (멱등)
+  4) 결과 요약 출력 (sitemap 개수 vs 실제 HTML 개수 대조)
 
 왜 이 파일이 생겼나 (2026-08-03)
 --------------------------------
@@ -156,12 +157,16 @@ def main():
     # 문제를 놓칠 뻔했다. 실패는 반드시 문제 목록에 올린다.
     failed = []
 
-    print("[1/2] 광고 주입 — ads_fix.py")
+    print("[1/3] 광고 주입 — ads_fix.py")
     if not run("ads_fix.py"):
         failed.append("ads_fix.py")
-    print("\n[2/2] SEO 정비 — seo_fix.py")
+    print("\n[2/3] SEO 정비 — seo_fix.py")
     if not run("seo_fix.py"):
         failed.append("seo_fix.py")
+    print("\n[3/3] 쿠팡 카드 점검 — coupang_cards.py")
+    # 카드 스크립트는 대상 13곳만 다룬다. 새 글 발행을 막지 않도록 실패는 경고만 한다.
+    if not run("coupang_cards.py"):
+        print("  ℹ️ 쿠팡 카드 주입은 건너뛰고 발행을 계속한다 (대상 기사는 카드 없이 유지)")
 
     problems = audit()
     for f in failed:

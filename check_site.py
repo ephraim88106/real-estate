@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 """발행 전 사이트 무결성 검사. 하나라도 실패하면 종료코드 1 — 푸시하지 말 것.
 검사: main.js 문법 / 기사 id 중복 / 기사 파일 존재 / sitemap .html 잔존 / 기사 canonical."""
-import re, subprocess, sys, os
+import re, subprocess, sys, os, shutil
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 errs = []
 js = open('main.js', encoding='utf-8').read()
-r = subprocess.run(['node', '-e', "new Function(require('fs').readFileSync('main.js','utf8'))"],
-                   capture_output=True, text=True)
-if r.returncode:
-    errs.append('main.js 문법 오류:\n' + r.stderr.strip()[:600])
+node = shutil.which('node') or shutil.which('nodejs')
+if node:
+    r = subprocess.run([node, '-e', "new Function(require('fs').readFileSync('main.js','utf8'))"],
+                       capture_output=True, text=True)
+    if r.returncode:
+        errs.append('main.js 문법 오류:\n' + r.stderr.strip()[:600])
+else:
+    print('[경고] node 없음 — main.js 문법 검사는 건너뜀(다른 검사는 그대로 수행)')
 ids = re.findall(r'\bid:\s*(\d+)', js)
 dups = {i for i in ids if ids.count(i) > 1}
 if dups: print(f'[경고] 기존 id 중복(차단 안 함): {sorted(dups)}')
