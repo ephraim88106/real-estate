@@ -40,6 +40,20 @@ OG_IMAGE    = SITE + "/assets/og-default.png"
 NAVER_VERIFY = "d2d04ef6511f70caa75e92b675ce976631395d80"
 DEAD_DOMAINS = ["real-estate-insight.kr"]          # canonical 이 잘못 가리키던 죽은 도메인들
 ARTICLE_RE  = re.compile(r"^(article|20\d{2})")   # 글로 취급할 파일명 패턴
+
+# 2026-12-03: 운영자(사업자) 표기 — ephseed.com·expectant.ephseed.com 에 이미 공개된 값만 쓴다.
+#   감사에서 인덱스 푸터의 '서울특별시 중구 세종대로 100 | 발행인 김인사이트 |
+#   등록번호 서울-가00000 | 02-000-0000' 이 임시값이라고 지적됨 → 실제 값으로 교체.
+BIZ = {
+    "name": "에브라임 시드(Ephraim Seed)",
+    "ceo": "김남호",
+    "reg": "359-05-03748",
+    "addr": "인천광역시 연수구 아카데미로 446",
+    "tel": "010-5944-0714",
+    "mail": "ephraimseed88@gmail.com",
+}
+# 인덱스는 자체 디자인 푸터에 사업자 정보가 들어가므로 바를 따로 넣지 않는다.
+FOOT_SKIP = {"index.html"}
 # ────────────────────────────────────────────────────────────────────
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -248,6 +262,43 @@ def fix_file(rel):
 
     block = build_block(rel, src)
     src = re.sub(r"[ \t\n]*</head>", "\n" + block + "\n</head>", src, count=1, flags=re.I)
+
+    if rel.replace(os.sep, "/") not in FOOT_SKIP:
+        src = fix_bizfooter(src)
+
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(src)
+    return "ok"
+
+
+# ── 운영자(사업자) 정보 푸터 ──────────────────────────────────────────
+# 2026-12-03: 기사 푸터에는 '© 2026 부동산인사이트' 만 있고 사업자 정보가 없었다.
+#   seo_fix.py 가 모든 페이지 </body> 직전에 같은 블록을 넣어 새 기사에도 자동 적용된다.
+FOOT_BEGIN, FOOT_END = "<!-- BIZINFO:BEGIN -->", "<!-- BIZINFO:END -->"
+
+
+def bizfooter_block():
+    return (
+        FOOT_BEGIN + "\n"
+        '<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;'
+        'color:#8a949f;background:#f4f7fa;border-top:1px solid #e3e8ee;">\n'
+        '  <p style="margin:0;">%s · 대표 %s · 사업자등록번호 %s</p>\n'
+        '  <p style="margin:2px 0 0;">%s · 전화 %s · 이메일 %s</p>\n'
+        '  <p style="margin:2px 0 0;">© 2026 %s All Rights Reserved</p>\n'
+        "</div>\n"
+        % (BIZ["name"], BIZ["ceo"], BIZ["reg"], BIZ["addr"], BIZ["tel"], BIZ["mail"], BIZ["name"])
+    ) + FOOT_END
+
+
+def fix_bizfooter(src):
+    # 재실행 안전: 기존 블록과 그 앞뒤 빈 줄을 함께 지운 뒤 </body> 직전에 다시 넣는다.
+    src = re.sub(r"(?:[ \t]*\n)*[ \t]*" + re.escape(FOOT_BEGIN) + r".*?" + re.escape(FOOT_END) + r"[ \t]*\n*",
+                 "", src, flags=re.S)
+    m = re.search(r"[ \t]*</body>", src, flags=re.I)
+    if not m:
+        return src
+    head = re.sub(r"\n{2,}$", "\n", src[:m.start()])
+    return head + "\n" + bizfooter_block() + "\n" + src[m.start():]
 
     with open(path, "w", encoding="utf-8") as f:
         f.write(src)

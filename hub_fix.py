@@ -255,7 +255,17 @@ HOME_CSS = """<style>
 </style>"""
 
 
+def total_articles():
+    """저장소에 실제로 있는 기사 파일 수 — hubs.json 목록(대표 글)과는 별개."""
+    n = 0
+    for fn in os.listdir(ROOT):
+        if fn.endswith(".html") and re.match(r"^(article|[a-z]+_2026|20\d\d)", fn):
+            n += 1
+    return n
+
+
 def build_home(cfg, pages):
+    total = total_articles()
     cols = ""
     for hub in cfg["hubs"]:
         live = [s for s in hub["files"] if s in pages]
@@ -263,12 +273,14 @@ def build_home(cfg, pages):
                      for s in live)
         cols += ('      <div class="hub-home-col">\n'
                  '        <h3><a href="/%s/">%s</a></h3>\n'
-                 '        <p class="hub-home-n">%d편</p>\n        <ul>\n%s        </ul>\n'
+                 '        <p class="hub-home-n">대표 %d편</p>\n        <ul>\n%s        </ul>\n'
                  '      </div>\n' % (hub["slug"], esc(hub["name"]), len(live), li))
+    # 2026-12-03: "전체 25편"은 hubs.json 에 적힌 대표 글 수였다(실제 기사는 500편대).
+    #   전체 편수는 저장소의 기사 파일 수로, 아래 목록은 대표 글임을 밝혀 적는다.
     return ('%s\n%s\n<section class="hub-home">\n  <h2>분야별로 찾아보기</h2>\n'
-            '  <p class="hub-home-lede">주제별로 정리한 %d개 분야, 전체 %d편입니다.</p>\n'
+            '  <p class="hub-home-lede">주제별로 정리한 %d개 분야 · 전체 %d편 가운데 대표 글 %d편을 골랐습니다.</p>\n'
             '  <div class="hub-home-grid">\n%s  </div>\n</section>\n%s'
-            % (HM_B, HOME_CSS, len(cfg["hubs"]), len(pages), cols, HM_E))
+            % (HM_B, HOME_CSS, len(cfg["hubs"]), total, len(pages), cols, HM_E))
 
 
 def inject_home(cfg, pages):
@@ -338,6 +350,11 @@ def main():
 
     # 4) 홈페이지 블록
     inject_home(cfg, pages)
+
+    # 5) 2026-12-03: 허브 페이지는 이 스크립트가 새로 만들므로(진짜 헤드만 있음)
+    #    canonical·og·robots 를 다시 입힌다. 안 돌리면 허브 페이지가 메타 없는 상태로 배포된다.
+    import subprocess, sys as _sys
+    subprocess.run([_sys.executable, os.path.join(ROOT, "seo_fix.py")], cwd=ROOT)
 
 
 main()
