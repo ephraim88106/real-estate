@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 505,
+    url: 'article_20261203_1_relocation-allowance_v2.html',
+    category: '재개발',
+    title: '주거이전비 뜻 — 세입자 4개월분 산정과 지급 대상, 이사비 별도 지급 여부',
+    summary: '정비구역 세입자의 주거이전비는 가구원수별 월평균 가계지출비의 4개월분이며, 소유자는 2개월분이다. 3개월 이상 거주 요건을 따지는 시점, 무허가건축물 세입자 1년 요건, 동산이전비·보증금과의 구분을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-03',
+    title_en: 'Relocation Allowance for Redevelopment Tenants: Four Months\' Pay, Eligibility and Moving Costs',
+    summary_en: 'Tenants in a redevelopment zone receive four months of the urban-worker household average monthly expenditure as a relocation allowance; owner-occupants get two. We explain the three-month residence test and its reference date, the one-year rule for unauthorized buildings, and how moving costs and deposits differ.'
+  },
+  {
     id: 504,
     url: 'article_20261202_1_investment_v2.html',
     category: '투자',
