@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 506,
+    url: 'article_20261204_1_capital-gains-expense_v2.html',
+    category: '투자',
+    title: '양도소득세 필요경비 얼마까지 — 자본적 지출 인정 범위와 증빙 종류',
+    summary: '양도차익에서 빼는 필요경비는 취득가액·자본적 지출·양도비로 나뉜다. 샷시·확장 같은 개량은 인정되지만 도배·장판 같은 수선은 빠지고, 환산취득가액을 쓰면 기준시가 3% 개산공제만 남는다. 세금계산서·계좌이체 등 증빙 조건을 함께 해설한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-04',
+    title_en: 'Capital Gains Tax Deductible Expenses in Korea: Capital vs Revenue Expenditure and Proof Rules',
+    summary_en: 'Deductible expenses cover acquisition cost, capital expenditure and transfer costs. Extensions and equipment qualify, wallpapering and flooring do not, and the estimated-cost method leaves only a 3% standard deduction. Documentation requirements are explained.'
+  },
+  {
     id: 505,
     url: 'article_20261203_1_relocation-allowance_v2.html',
     category: '재개발',
