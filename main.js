@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 507,
+    url: 'article_20261205_1_japan-fixed-asset-tax_v2.html',
+    category: '해외',
+    title: '고정자산세 뜻 — 1월 1일 소유자 과세와 도시계획세 합산, 납세관리인 지정 시기',
+    summary: '일본 부동산 보유세인 고정자산세는 표준세율 1.4%에 도시계획세 최대 0.3%가 더해지고, 매년 1월 1일 소유자에게 부과된다. 소규모 주택용지 특례와 신축 감액, 연 4회 납기, 해외 거주 소유자의 납세관리인 신고를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-05',
+    title_en: 'Japan Fixed Asset Tax Explained: January 1 Owner Rule, City Planning Tax and Tax Agent for Non-Residents',
+    summary_en: 'Japan fixed asset tax has a 1.4% standard rate plus up to 0.3% city planning tax, charged to the owner on January 1. Residential land relief, new-build reductions, four instalments and the tax agent for overseas owners are explained.'
+  },
+  {
     id: 506,
     url: 'article_20261204_1_capital-gains-expense_v2.html',
     category: '투자',

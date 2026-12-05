@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>고정자산세 뜻 — 1월 1일 소유자 과세와 도시계획세 합산, 납세관리인 지정 시기</title>
+<meta name="google-adsense-account" content="ca-pub-9118774019383180">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9118774019383180" crossorigin="anonymous"></script>
+<meta name="description" content="일본 부동산을 가진 한국인이 매년 내는 고정자산세·도시계획세의 표준세율 1.4%·0.3%, 1월 1일 소유자 과세 원칙, 주택용지 특례, 신축 감액, 납세관리인과 납기 구조를 해설한다.">
+<meta name="keywords" content="일본 고정자산세, 도시계획세, 일본 부동산 세금, 납세관리인, 소규모주택용지, 일본 부동산 보유세">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --primary: #0D2B55;
+    --accent: #006E8A;
+    --accent-light: #e6f4f7;
+    --accent-mid: #4a9db3;
+    --text: #1a1a2e;
+    --text-muted: #555;
+    --bg: #f8f9fa;
+    --white: #fff;
+    --border: #e0e0e0;
+    --gold: #F4A52D;
+  }
+  body { font-family: 'Noto Sans KR', sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; font-size: 16px; }
+
+  /* Header */
+  header { background: var(--primary); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 12px rgba(0,0,0,0.3); }
+  .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; height: 60px; }
+  .logo { font-family: 'Noto Serif KR', serif; font-size: 1.4rem; font-weight: 700; color: #fff; text-decoration: none; }
+  .logo span { color: var(--gold); }
+  nav { display: flex; gap: 24px; }
+  nav a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; }
+  nav a:hover { color: var(--gold); }
+  @media (max-width: 768px) { nav { display: none; } .logo { font-size: 1.1rem; } }
+
+  /* Hero */
+  .hero { background: linear-gradient(135deg, #003A4A 0%, #006E8A 55%, #003A4A 100%); padding: 60px 20px; }
+  .hero-inner { max-width: 900px; margin: 0 auto; }
+  .category-tag { display: inline-block; background: var(--accent); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 14px; border-radius: 20px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 18px; border: 1px solid rgba(255,255,255,0.35); }
+  .hero h1 { font-family: 'Noto Serif KR', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 900; color: #fff; line-height: 1.4; margin-bottom: 18px; }
+  .hero .subtitle { color: rgba(255,255,255,0.85); font-size: 1rem; margin-bottom: 24px; }
+  .hero-meta { display: flex; gap: 20px; color: rgba(255,255,255,0.7); font-size: 0.82rem; flex-wrap: wrap; }
+  .hero-meta span::before { content: '📅 '; }
+  .hero-meta .author::before { content: '✍️ '; }
+
+  /* Layout */
+  .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; display: grid; grid-template-columns: 1fr 300px; gap: 40px; }
+  @media (max-width: 1000px) { .container { grid-template-columns: 1fr; } }
+
+  /* Article */
+  article h2 { font-family: 'Noto Serif KR', serif; font-size: 1.5rem; font-weight: 700; margin: 36px 0 16px; border-left: 4px solid var(--accent); padding-left: 16px; color: var(--primary); }
+  article p { margin-bottom: 18px; color: #333; line-height: 1.9; }
+  article ul { margin: 16px 0 20px 20px; }
+  article ul li { margin-bottom: 10px; color: #333; }
+  article ul li strong { color: var(--primary); }
+
+  /* Data Box */
+  .data-box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0; }
+  @media (max-width: 600px) { .data-box { grid-template-columns: 1fr; } }
+  .data-card { background: var(--accent-light); border: 1px solid var(--accent); border-radius: 10px; padding: 20px; text-align: center; }
+  .data-card .num { font-size: 1.8rem; font-weight: 700; color: var(--accent); font-family: 'Noto Serif KR', serif; }
+  .data-card .label { font-size: 0.82rem; color: var(--text-muted); margin-top: 6px; line-height: 1.4; }
+
+  /* Quote Box */
+  .quote-box { background: var(--accent-light); border-left: 5px solid var(--accent); padding: 24px 28px; margin: 28px 0; border-radius: 0 10px 10px 0; }
+  .quote-box p { font-family: 'Noto Serif KR', serif; font-style: italic; color: #0b4a5c; font-size: 1.05rem; line-height: 1.8; margin: 0; }
+  .quote-box cite { display: block; margin-top: 12px; font-size: 0.82rem; color: var(--accent); font-style: normal; font-weight: 600; }
+
+  /* Insight Box */
+  .insight-box { background: #eef7f9; border: 2px solid var(--accent); border-radius: 10px; padding: 24px; margin: 28px 0; }
+  .insight-box h3 { color: var(--accent); font-size: 1rem; font-weight: 700; margin-bottom: 14px; }
+  .insight-box ul { margin-left: 18px; }
+  .insight-box li { margin-bottom: 8px; font-size: 0.95rem; }
+
+  /* Warning Box */
+  .warning-box { background: #fff8e1; border: 2px solid #f4a52d; border-radius: 10px; padding: 20px; margin: 24px 0; }
+  .warning-box h3 { color: #b07a00; font-size: 0.95rem; margin-bottom: 10px; }
+  .warning-box p { color: #7a5500; font-size: 0.9rem; margin: 0; }
+
+  /* Disclaimer */
+  .disclaimer { background: #f5f5f5; border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-top: 40px; font-size: 0.82rem; color: #777; line-height: 1.7; }
+
+  /* Hashtags */
+  .hashtags { margin: 24px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .hashtag { background: var(--accent-light); color: var(--accent); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+
+  /* Sidebar */
+  .sidebar { }
+  .sidebar-widget { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 22px; margin-bottom: 24px; }
+  .sidebar-widget h3 { font-size: 0.95rem; font-weight: 700; color: var(--primary); margin-bottom: 14px; border-bottom: 2px solid var(--accent); padding-bottom: 8px; }
+  .sidebar-widget ul { list-style: none; }
+  .sidebar-widget ul li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.88rem; color: #444; }
+  .sidebar-widget ul li:last-child { border-bottom: none; }
+  .sidebar-widget ul li::before { content: '▸ '; color: var(--accent); font-size: 0.75rem; }
+  .sidebar-widget ul li a { color: #444; text-decoration: none; }
+  .sidebar-widget ul li a:hover { color: var(--accent); }
+  .summary-bullet { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 0.88rem; }
+  .summary-bullet .dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; margin-top: 7px; flex-shrink: 0; }
+
+  /* Table */
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.88rem; }
+  th { background: var(--accent); color: white; padding: 10px 12px; text-align: left; }
+  td { padding: 10px 12px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f9f9f9; }
+
+  /* Fixed sidebar ad */
+  .fixed-sidebar-ad { position: fixed; top: 150px; right: 20px; z-index: 1000; }
+  @media (max-width: 1400px) { .fixed-sidebar-ad { display: none; } }
+
+  footer { background: var(--primary); color: rgba(255,255,255,0.75); padding: 40px 20px; text-align: center; font-size: 0.85rem; }
+  footer .footer-logo { font-family: 'Noto Serif KR', serif; font-size: 1.2rem; color: white; margin-bottom: 10px; }
+  footer .footer-logo span { color: var(--gold); }
+</style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://realestate.ephseed.com/article_20261205_1_japan-fixed-asset-tax_v2">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="부동산인사이트">
+<meta property="og:title" content="고정자산세 뜻 — 1월 1일 소유자 과세와 도시계획세 합산, 납세관리인 지정 시기">
+<meta property="og:description" content="일본 부동산을 가진 한국인이 매년 내는 고정자산세·도시계획세의 표준세율 1.4%·0.3%, 1월 1일 소유자 과세 원칙, 주택용지 특례, 신축 감액, 납세관리인과 납기 구조를 해설한다.">
+<meta property="og:url" content="https://realestate.ephseed.com/article_20261205_1_japan-fixed-asset-tax_v2">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://realestate.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://realestate.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-05T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-05T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2GN2G2QF3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N2GN2G2QF3");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://realestate.ephseed.com/#organization", "name": "부동산인사이트", "url": "https://realestate.ephseed.com/"}, {"@type": "WebSite", "@id": "https://realestate.ephseed.com/#website", "url": "https://realestate.ephseed.com/", "name": "부동산인사이트", "description": "실시간 부동산 뉴스와 정책·시장 분석을 정리한 부동산 정보 사이트", "inLanguage": "ko-KR", "publisher": {"@id": "https://realestate.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://realestate.ephseed.com/article_20261205_1_japan-fixed-asset-tax_v2#page", "url": "https://realestate.ephseed.com/article_20261205_1_japan-fixed-asset-tax_v2", "headline": "고정자산세 뜻 — 1월 1일 소유자 과세와 도시계획세 합산, 납세관리인 지정 시기", "description": "일본 부동산을 가진 한국인이 매년 내는 고정자산세·도시계획세의 표준세율 1.4%·0.3%, 1월 1일 소유자 과세 원칙, 주택용지 특례, 신축 감액, 납세관리인과 납기 구조를 해설한다.", "inLanguage": "ko-KR", "image": "https://realestate.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://realestate.ephseed.com/#website"}, "datePublished": "2026-12-05", "dateModified": "2026-12-05", "author": {"@id": "https://realestate.ephseed.com/#organization"}, "publisher": {"@id": "https://realestate.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<div class="fixed-sidebar-ad">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-vH50HcSMSOmwFD8o"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+<div style="display: flex; justify-content: center; background: #fff; padding: 10px 0; border-bottom: 1px solid #eee;">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-c1XP1iKah32kfdAU"
+    data-ad-width="728"
+    data-ad-height="90"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">부동산<span>인사이트</span></a>
+    <nav>
+      <a href="#">시장동향</a>
+      <a href="#">정책·규제</a>
+      <a href="#">투자분석</a>
+      <a href="#">법률·세금</a>
+      <a href="#">칼럼</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="category-tag">해외부동산</span>
+    <h1>고정자산세 뜻<br>1월 1일 소유자 과세와 도시계획세 합산, 납세관리인 지정 시기</h1>
+    <p class="subtitle">일본 집을 사면 매년 고정자산세가 나온다 · 표준세율 1.4%에 도시계획세 최대 0.3%가 더해진다 · 해외 거주 소유자는 납세관리인이 사실상 필수다</p>
+    <div class="hero-meta">
+      <span>2026년 12월 5일</span>
+      <span class="author">부동산인사이트 편집팀</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <article>
+
+    <div class="data-box">
+      <div class="data-card"><div class="num">1.4%</div><div class="label">고정자산세 표준세율 · 시정촌이 조례로 달리 정할 수 있다</div></div>
+      <div class="data-card"><div class="num">최대 0.3%</div><div class="label">도시계획세 제한세율 · 시가화구역 등 도시계획 구역 안의 토지·건물에만 부과</div></div>
+      <div class="data-card"><div class="num">1월 1일</div><div class="label">과세 기준일 · 이날 등기부상 소유자에게 그해 세금 전액이 부과된다</div></div>
+    </div>
+
+    <p>일본 부동산을 사려는 한국인이 취득 단계 세금만큼 자주 놓치는 것이 보유 단계 세금이다. 일본에서는 토지와 건물을 갖고 있으면 매년 고정자산세를 내고, 도시계획 구역 안에 있으면 도시계획세가 함께 붙는다. 한국의 재산세와 비슷하지만 과세 기준일, 평가 방식, 납부 구조가 다르다. 이 글은 일본 고정자산세가 얼마나 나오는지와 누가 언제 내는지를 순서대로 살핀다.</p>
+
+    <p>숫자로 보면 큰 부담은 아니다. 평가액이 3,000만 엔인 물건이라면 세율을 단순히 곱해도 연 수십만 엔 수준이다. 그러나 과세 기준일이 1월 1일이라는 점, 해외에 살면 고지서가 제때 닿지 않을 수 있다는 점, 주택용지 특례와 신축 감액이 실제 세액을 크게 바꾼다는 점은 계산 전에 알아야 한다.</p>
+
+    <p>일본 지방세는 시정촌 조례와 연도별 세제개정의 영향을 받는다. 이 글은 2026년 12월 현재 공개된 국토교통성과 도쿄도 주세국 등의 안내를 바탕으로 한 일반 해설이다. 실제 세액은 소재지 시정촌의 고지서로 확인해야 한다.</p>
+
+    <h2>고정자산세는 누가 내나: 1월 1일 소유자 원칙</h2>
+    <p>고정자산세는 매년 1월 1일 현재 토지, 건물, 상각자산의 소유자로 고정자산 과세대장에 등록된 사람에게 부과된다. 1월 2일 이후에 소유권이 이전돼도 그해 납세의무자는 바뀌지 않는다. 그래서 연중에 팔면 매수인과 매도인이 일할 계산으로 정산하는 것이 관행이며, 이 정산은 세법상 의무가 아니라 계약 당사자 사이의 약정이다. 한국인 매수인이 12월에 잔금을 치렀다면 이듬해 1월 1일부터 본인 명의가 되어 다음 해 6월경 첫 고지서를 받는다.</p>
+    <p>도쿄 23구 안의 토지와 건물은 특례에 따라 시정촌이 아닌 도쿄도가 과세한다. 그 밖의 지역은 소재지 시정촌이 과세한다. 그래서 같은 도쿄도라도 23구와 다마 지역은 문의처가 다르다.</p>
+
+    <h2>세율: 고정자산세 1.4%와 도시계획세 0.3%</h2>
+    <p>고정자산세의 표준세율은 평가액(과세표준)의 1.4%다. 표준세율은 시정촌이 따라야 하는 상한이 아니라 기준으로 삼는 값이어서, 자치단체가 조례로 다르게 정할 수 있다. 도시계획세는 시정촌이 정하는 제한세율이 0.3%이고, 시가화구역 등 도시계획 구역 안에 있는 토지와 건물에만 부과된다. 도쿄 23구는 0.3%를 적용한다.</p>
+    <table>
+      <thead><tr><th>세목</th><th>세율</th><th>대상</th></tr></thead>
+      <tbody>
+        <tr><td>고정자산세</td><td>표준 1.4%</td><td>토지·건물·상각자산</td></tr>
+        <tr><td>도시계획세</td><td>상한 0.3%</td><td>도시계획 구역 안 토지·건물</td></tr>
+        <tr><td>합산</td><td>최대 약 1.7%</td><td>특례 적용 전 단순 합계</td></tr>
+      </tbody>
+    </table>
+    <p>다만 1.7%를 평가액에 그대로 곱하는 계산은 과대 추정이 되기 쉽다. 평가액은 실제 매매가가 아니라 시정촌이 매기는 고정자산 평가액이고, 주택이 서 있는 땅은 아래의 특례로 과세표준이 줄어든다.</p>
+
+    <div class="quote-box">
+      <p>"일본의 보유세는 매매가가 아니라 시청이 매긴 평가액에 붙는다. 호가를 기준으로 세금을 어림하면 자주 틀린다."</p>
+      <cite>— 편집팀 해설</cite>
+    </div>
+
+    <h2>주택용지 특례: 200㎡까지 6분의 1</h2>
+    <p>주택이 서 있는 토지는 과세표준을 줄여 주는 특례가 있다. 주택 1호당 200㎡까지인 소규모 주택용지는 고정자산세에서 가격의 6분의 1, 도시계획세에서 3분의 1만 과세표준으로 잡는다. 200㎡를 넘는 부분은 일반 주택용지로 고정자산세 3분의 1, 도시계획세 3분의 2가 과세표준이 된다. 이 특례는 주택이 그 땅에 있을 때 적용되므로 건물을 헐어 빈 땅이 되면 특례가 사라지고 세액이 크게 늘 수 있다.</p>
+    <p>한국인이 주로 사는 도심 원룸·맨션 한 호실은 대지권 비율이 작아 이 특례가 이미 반영된 상태에서 세액이 나온다. 반대로 단독주택이나 건물 한 동을 통째로 산 경우에는 땅 면적에 따라 특례 적용 폭이 달라진다.</p>
+
+    <h2>신축 감액: 3년간 건물분 2분의 1</h2>
+    <p>일정 요건의 신축 주택은 건물분 고정자산세를 일정 기간 감액한다. 일반 주택은 신축 후 3년간, 3층 이상 내화·준내화 건축물은 5년간 120㎡까지의 부분에 대해 세액이 2분의 1로 줄어든다. 대상은 바닥면적 50㎡ 이상 280㎡ 이하 등의 요건을 충족한 주택이다. 한국인이 신축 맨션을 사는 사례가 많은 만큼 이 감액은 실제 세액 추정에서 비중이 크다. 이 감액은 시한이 정해진 특례로 연장 여부가 세제개정으로 정해지므로, 2026년 12월 현재 적용 여부는 소재지 시정촌에서 확인해야 한다.</p>
+    <p>감액 기간이 끝나는 해에는 세액이 눈에 띄게 오른다. 임대 수익률을 계산할 때 감액이 끝난 뒤의 세액으로 보수적으로 계산해 두는 편이 안전하다.</p>
+
+    <div class="quote-box">
+      <p>"신축 감액은 매입 직후 몇 년의 세금을 낮춰 주지만, 임대 수익률은 감액이 끝난 해를 기준으로 다시 계산해야 한다."</p>
+      <cite>— 편집팀 해설</cite>
+    </div>
+
+    <h2>납부 시기와 평가 갱신</h2>
+    <p>고지서(납세통지서)는 보통 매년 4월에서 6월 사이에 발송된다. 도쿄도 주세국 안내에서는 6월·9월·12월·2월에 제1기부터 제4기를 나눠 낸다. 납기는 시정촌 조례에 따라 다르며, 일시납도 가능한 곳이 많다. 평가액은 3년에 한 번 재평가(평가替え)한다. 재평가 해에는 토지 가격 변동이 반영돼 세액이 달라질 수 있고, 급격히 오르는 것을 막는 부담조정 장치가 있다.</p>
+
+    <h2>해외 거주 소유자: 납세관리인 지정</h2>
+    <p>한국에 사는 소유자는 일본 시정촌 입장에서 해외 거주 납세자다. 고지서는 과세대장에 등록된 주소로 가기 때문에 해외 주소가 등록되지 않았거나 일본 내 옛 주소로 나가면 납기를 놓치고 연체금이 붙는다. 이를 막으려고 일본 안에 사는 납세관리인(일본 내 대리인)을 정해 시정촌에 신고하는 제도가 있다. 시정촌 안내는 해외로 이주한 소유자에게 송부처 변경 또는 납세관리인 신고를 확인하라고 안내한다. 관리회사나 법무사·세무사가 납세관리인을 맡는 경우가 많고, 이 비용은 별도로 든다. 취득 직후, 첫 고지서가 나오기 전에 신고하는 것이 안전하다.</p>
+
+    <h2>제도 평가</h2>
+    <p>일본의 고정자산세는 세율이 낮은 편이고 평가액 기준이라 예측하기 쉽다는 장점이 있다. 반면 평가액이 실거래가와 달라 매입가로 세액을 역산하기 어렵고, 1월 1일 기준일과 납세관리인 같은 절차를 모르면 해외 소유자가 불이익을 볼 수 있다. 한국의 재산세와 달리 6월 단일 기준일 구조가 아니라 연 4회 분납이 기본이라는 점도 차이다.</p>
+
+    <div class="insight-box">
+      <h3>📋 일본 부동산 보유 전에 확인할 것</h3>
+      <ul>
+        <li><strong>매입 전에 최근 연도 고정자산세·도시계획세 고지 금액을 매도인에게 받는다.</strong> 이게 가장 정확한 세액 근거다.</li>
+        <li><strong>잔금일과 1월 1일의 관계를 확인한다.</strong> 연중 매입이면 매도인과 일할 정산 약정을 계약서에 넣는다.</li>
+        <li><strong>신축 감액의 남은 기간을 확인한다.</strong> 감액 종료 후 세액으로 수익률을 다시 계산한다.</li>
+        <li><strong>납세관리인을 취득 직후 신고한다.</strong> 관리회사와 비용을 미리 합의한다.</li>
+        <li><strong>소재지가 23구인지 시정촌인지 구분한다.</strong> 문의처와 납기가 다르다.</li>
+        <li><strong>한국 신고 의무도 따로 확인한다.</strong> 일본 세금 납부와 별개로 해외부동산 취득·임대소득 신고가 있다.</li>
+      </ul>
+    </div>
+
+    <h2>결론</h2>
+    <p>일본 고정자산세는 평가액의 1.4%가 표준이고 도시계획세 최대 0.3%가 더해지지만, 주택용지 특례와 신축 감액으로 실제 세액은 이보다 낮은 경우가 많다. 납세의무자는 1월 1일 소유자이며, 해외에 사는 소유자는 납세관리인을 정해 고지서가 제때 닿게 해야 한다. 매입 전 마지막 고지서 금액을 확인하고 감액 종료 후 세액까지 넣어 수익률을 계산하는 것이 현실적인 방법이다.</p>
+
+    <div class="hashtags">
+      <span class="hashtag">#일본부동산</span>
+      <span class="hashtag">#고정자산세</span>
+      <span class="hashtag">#도시계획세</span>
+      <span class="hashtag">#납세관리인</span>
+      <span class="hashtag">#해외부동산세금</span>
+    </div>
+
+    <div class="disclaimer">
+      <strong>면책 고지</strong><br>
+      본 글은 2026년 12월 현재 공개된 일본 국토교통성·도쿄도 주세국 등의 안내를 바탕으로 한 일반 해설이며 세무 자문이 아닙니다. 세율·특례·납기는 시정촌 조례와 세제개정에 따라 달라질 수 있습니다. 실제 세액과 납부 절차는 소재지 시정촌의 고지서와 일본 세무사, 한국 세무 전문가를 통해 확인하시기 바랍니다.
+    </div>
+  </article>
+
+  <aside class="sidebar">
+    <div class="sidebar-widget">
+      <h3>📌 핵심 요약</h3>
+      <div class="summary-bullet"><div class="dot"></div><div>고정자산세 표준세율 1.4%, 도시계획세 최대 0.3%</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>납세의무자는 1월 1일 과세대장상 소유자</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>소규모 주택용지 200㎡까지 과세표준 6분의 1(도시계획세는 3분의 1)</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>신축 주택은 건물분 세액 3~5년간 2분의 1 감액</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>해외 거주 소유자는 납세관리인 신고로 고지서 수령 확보</div></div>
+    </div>
+
+    <div class="sidebar-widget">
+      <h3>🔗 관련 기사</h3>
+      <ul>
+        <li><a href="article_20261128_1_uk-sdlt-foreign-buyer_v2.html">영국 SDLT 비거주자 세율 — 183일 체류와 추가주택 5% 가산 시기</a></li>
+        <li><a href="article_20261024_1_us-property-tax_v2.html">캘리포니아 텍사스 재산세 납부 언제 — 11월·1월 납기와 연체 가산금</a></li>
+        <li><a href="article_20260926_1_singapore_absd_v2.html">싱가포르 외국인 주택 취득세 얼마 — ABSD 세율과 계산 사례</a></li>
+        <li><a href="article_20260829_1_overseas-capital-gains-tax_v2.html">해외부동산 양도소득세 계산법 — 세율·기본공제와 신고기한 정리</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-widget">
+      <h3>🗂️ 과세표준 특례</h3>
+      <table style="font-size:0.8rem;">
+        <thead><tr><th>구분</th><th>고정자산세</th><th>도시계획세</th></tr></thead>
+        <tbody>
+          <tr><td>200㎡까지</td><td>1/6</td><td>1/3</td></tr>
+          <tr><td>200㎡ 초과</td><td>1/3</td><td>2/3</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </aside>
+
+</div>
+
+<footer>
+  <div class="footer-logo">부동산<span>인사이트</span></div>
+  <p style="margin-top:8px;">© 2026 부동산인사이트. 본 콘텐츠의 무단 전재 및 재배포를 금합니다.</p>
+  <p style="margin-top:6px; font-size:0.78rem;">본 사이트의 모든 정보는 투자 참고용이며 투자 손실에 대한 책임은 투자자 본인에게 있습니다.</p>
+</footer>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#8a949f;background:#f4f7fa;border-top:1px solid #e3e8ee;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
