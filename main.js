@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 509,
+    url: 'article_20261206_1_ushousing_v2.html',
+    category: '해외',
+    title: '미국 주택 거래 32년 만에 ‘최저’인데 집값은 버틴다?…모기지 7% 시대, 한국인의 ‘미국 집 사기’ 타이밍',
+    summary: '리얼터닷컴은 2027년 미국 기존주택 거래가 389만 채로 1995년 이후 최저일 것으로 전망했다. 금리 7% 안팎에도 가격이 버티는 락인 효과와 월 상환 부담, 보험료·환율 등 한국 투자자가 따질 변수를 분석한다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-06',
+    title_en: 'US Home Sales Hit a 32-Year Low, Yet Prices Hold: Is Now the Time for Korean Buyers at 7% Mortgages?',
+    summary_en: 'Realtor.com projects 2027 existing-home sales of 3.89 million, the lowest since 1995. We examine the lock-in effect holding prices up, monthly payment burdens, and the insurance and FX variables Korean buyers must weigh.'
+  },
+  {
+    id: 508,
+    url: 'article_20261206_2_seoulturn_v2.html',
+    category: '칼럼',
+    title: '서울 아파트값 140주 만의 ‘-0.01%’…강남이 먼저 꺾였다, 변곡점인가 숨 고르기인가',
+    summary: '한국부동산원 주간 통계에서 서울 아파트 매매가격이 2024년 3월 이후 140주 만에 0.01% 하락했다. 강남3구 약세와 중저가 지역 상승이 엇갈린 이번 숫자의 의미와 정책 영향, 전세 불안을 칼럼으로 해설한다.',
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-06',
+    title_en: 'Seoul Apartment Prices Slip 0.01% After 140 Weeks: Turning Point or Breather?',
+    summary_en: 'Seoul apartment prices fell 0.01% weekly for the first time in 140 weeks. This column explains the Gangnam-led weakness, the split with lower-priced districts, and policy and jeonse implications.'
+  },
+  {
     id: 507,
     url: 'article_20261205_1_japan-fixed-asset-tax_v2.html',
     category: '해외',
