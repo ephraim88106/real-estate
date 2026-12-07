@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 512,
+    url: 'article_20261207_1_hangangsplit_v2.html',
+    category: '시장동향',
+    title: '서울 -0.01%, 8곳은 내리고 15곳은 올랐다…한강 남북으로 갈린 ‘하락 전환’의 실체',
+    summary: '11월 5주 서울 아파트값은 -0.01%로 돌아섰지만 하락 8곳·보합 2곳·상승 15곳, 한강 이남 -0.12% 대 이북 +0.12%로 시장이 갈렸다. 평균 뒤에 가려진 분포와 전세 신호, 과거 하락 구간과의 비교를 분석한다.',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-07',
+    title_en: 'Seoul -0.01%: 8 Districts Fell, 15 Rose — The Real Story Behind the Han River Divide',
+    summary_en: 'Seoul apartment prices turned -0.01% in the last week of November, but 8 districts fell, 2 were flat and 15 rose, with south of the Han River at -0.12% and north at +0.12%. We analyze the distribution behind the average, jeonse signals and past downturns.'
+  },
+  {
+    id: 511,
+    url: 'article_20261207_2_taxreform_v2.html',
+    category: '정책',
+    title: '‘오래 가진 집’에서 ‘오래 산 집’으로…국회 통과 세제개편, 종부세 14억·장특공제 개편의 승자와 패자',
+    summary: '12월 2일 국회를 통과한 것으로 보도된 세제개편은 종부세 1주택 공제를 14억 원으로 올리고 장기보유특별공제를 거주 중심으로 바꾼다. 다주택 중과 한시 완화와 금융 규제의 엇박자 가능성까지 평가한다.',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-07',
+    title_en: 'From Holding Long to Living Long: Winners and Losers of the Tax Reform Passed by the National Assembly',
+    summary_en: 'The tax reform reported to have passed the National Assembly on Dec 2 raises the single-home comprehensive property tax deduction to 14 billion won and shifts long-term holding deductions toward residency. We assess the temporary relief for multi-home owners and possible conflicts with financial rules.'
+  },
+  {
     id: 510,
     url: 'article_20261207_1_cofix-types_v2.html',
     category: '시장동향',
