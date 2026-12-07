@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 510,
+    url: 'article_20261207_1_cofix-types_v2.html',
+    category: '시장동향',
+    title: '코픽스 뜻 — 신규취급액·잔액·신잔액 차이와 변동금리 반영 언제부터',
+    summary: '코픽스는 8개 은행의 자금조달 비용을 평균한 지표로 신규취급액·잔액·신잔액 세 가지로 나뉜다. 2026년 10월분 3.62%·3.26%·2.93%와 매월 15일 공시, 신규·기존 대출 반영 시점을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-07',
+    title_en: 'What Is COFIX — New-Funding, Balance and New-Balance Types and When Floating Loan Rates Reset',
+    summary_en: 'COFIX averages eight banks\' funding costs in three variants. October 2026 readings were 3.62%, 3.26% and 2.93%; the post explains the monthly release and when new and existing floating-rate loans reprice.'
+  },
+  {
     id: 509,
     url: 'article_20261206_1_ushousing_v2.html',
     category: '해외',

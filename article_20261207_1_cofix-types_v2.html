@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>코픽스 뜻 — 신규취급액·잔액·신잔액 차이와 변동금리 반영 언제부터</title>
+<meta name="google-adsense-account" content="ca-pub-9118774019383180">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9118774019383180" crossorigin="anonymous"></script>
+<meta name="description" content="코픽스가 무엇이고 신규취급액·잔액·신잔액 세 지표가 어떻게 다른지, 2026년 10월분 수치(3.62%·3.26%·2.93%)와 공시일, 변동금리 주택담보대출 반영 시점을 해설한다.">
+<meta name="keywords" content="코픽스, 코픽스 뜻, 신규취급액 코픽스, 잔액기준 코픽스, 신잔액 코픽스, 주택담보대출 변동금리">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --primary: #0D2B55;
+    --accent: #1A4D8F;
+    --accent-light: #e8eef7;
+    --accent-mid: #5b82b8;
+    --text: #1a1a2e;
+    --text-muted: #555;
+    --bg: #f8f9fa;
+    --white: #fff;
+    --border: #e0e0e0;
+    --gold: #F4A52D;
+  }
+  body { font-family: 'Noto Sans KR', sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; font-size: 16px; }
+
+  /* Header */
+  header { background: var(--primary); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 12px rgba(0,0,0,0.3); }
+  .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; height: 60px; }
+  .logo { font-family: 'Noto Serif KR', serif; font-size: 1.4rem; font-weight: 700; color: #fff; text-decoration: none; }
+  .logo span { color: var(--gold); }
+  nav { display: flex; gap: 24px; }
+  nav a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; }
+  nav a:hover { color: var(--gold); }
+  @media (max-width: 768px) { nav { display: none; } .logo { font-size: 1.1rem; } }
+
+  /* Hero */
+  .hero { background: linear-gradient(135deg, #0D2B55 0%, #1A4D8F 55%, #0D2B55 100%); padding: 60px 20px; }
+  .hero-inner { max-width: 900px; margin: 0 auto; }
+  .category-tag { display: inline-block; background: var(--accent); color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 14px; border-radius: 20px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 18px; border: 1px solid rgba(255,255,255,0.35); }
+  .hero h1 { font-family: 'Noto Serif KR', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 900; color: #fff; line-height: 1.4; margin-bottom: 18px; }
+  .hero .subtitle { color: rgba(255,255,255,0.85); font-size: 1rem; margin-bottom: 24px; }
+  .hero-meta { display: flex; gap: 20px; color: rgba(255,255,255,0.7); font-size: 0.82rem; flex-wrap: wrap; }
+  .hero-meta span::before { content: '📅 '; }
+  .hero-meta .author::before { content: '✍️ '; }
+
+  /* Layout */
+  .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; display: grid; grid-template-columns: 1fr 300px; gap: 40px; }
+  @media (max-width: 1000px) { .container { grid-template-columns: 1fr; } }
+
+  /* Article */
+  article h2 { font-family: 'Noto Serif KR', serif; font-size: 1.5rem; font-weight: 700; margin: 36px 0 16px; border-left: 4px solid var(--accent); padding-left: 16px; color: var(--primary); }
+  article p { margin-bottom: 18px; color: #333; line-height: 1.9; }
+  article ul { margin: 16px 0 20px 20px; }
+  article ul li { margin-bottom: 10px; color: #333; }
+  article ul li strong { color: var(--primary); }
+
+  /* Data Box */
+  .data-box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px 0; }
+  @media (max-width: 600px) { .data-box { grid-template-columns: 1fr; } }
+  .data-card { background: var(--accent-light); border: 1px solid var(--accent); border-radius: 10px; padding: 20px; text-align: center; }
+  .data-card .num { font-size: 1.8rem; font-weight: 700; color: var(--accent); font-family: 'Noto Serif KR', serif; }
+  .data-card .label { font-size: 0.82rem; color: var(--text-muted); margin-top: 6px; line-height: 1.4; }
+
+  /* Quote Box */
+  .quote-box { background: var(--accent-light); border-left: 5px solid var(--accent); padding: 24px 28px; margin: 28px 0; border-radius: 0 10px 10px 0; }
+  .quote-box p { font-family: 'Noto Serif KR', serif; font-style: italic; color: #0d2b55; font-size: 1.05rem; line-height: 1.8; margin: 0; }
+  .quote-box cite { display: block; margin-top: 12px; font-size: 0.82rem; color: var(--accent); font-style: normal; font-weight: 600; }
+
+  /* Insight Box */
+  .insight-box { background: #eef2f9; border: 2px solid var(--accent); border-radius: 10px; padding: 24px; margin: 28px 0; }
+  .insight-box h3 { color: var(--accent); font-size: 1rem; font-weight: 700; margin-bottom: 14px; }
+  .insight-box ul { margin-left: 18px; }
+  .insight-box li { margin-bottom: 8px; font-size: 0.95rem; }
+
+  /* Warning Box */
+  .warning-box { background: #fff8e1; border: 2px solid #f4a52d; border-radius: 10px; padding: 20px; margin: 24px 0; }
+  .warning-box h3 { color: #b07a00; font-size: 0.95rem; margin-bottom: 10px; }
+  .warning-box p { color: #7a5500; font-size: 0.9rem; margin: 0; }
+
+  /* Disclaimer */
+  .disclaimer { background: #f5f5f5; border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-top: 40px; font-size: 0.82rem; color: #777; line-height: 1.7; }
+
+  /* Hashtags */
+  .hashtags { margin: 24px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .hashtag { background: var(--accent-light); color: var(--accent); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+
+  /* Sidebar */
+  .sidebar { }
+  .sidebar-widget { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 22px; margin-bottom: 24px; }
+  .sidebar-widget h3 { font-size: 0.95rem; font-weight: 700; color: var(--primary); margin-bottom: 14px; border-bottom: 2px solid var(--accent); padding-bottom: 8px; }
+  .sidebar-widget ul { list-style: none; }
+  .sidebar-widget ul li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.88rem; color: #444; }
+  .sidebar-widget ul li:last-child { border-bottom: none; }
+  .sidebar-widget ul li::before { content: '▸ '; color: var(--accent); font-size: 0.75rem; }
+  .sidebar-widget ul li a { color: #444; text-decoration: none; }
+  .sidebar-widget ul li a:hover { color: var(--accent); }
+  .summary-bullet { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 0.88rem; }
+  .summary-bullet .dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; margin-top: 7px; flex-shrink: 0; }
+
+  /* Table */
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.88rem; }
+  th { background: var(--accent); color: white; padding: 10px 12px; text-align: left; }
+  td { padding: 10px 12px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f9f9f9; }
+
+  /* Fixed sidebar ad */
+  .fixed-sidebar-ad { position: fixed; top: 150px; right: 20px; z-index: 1000; }
+  @media (max-width: 1400px) { .fixed-sidebar-ad { display: none; } }
+
+  footer { background: var(--primary); color: rgba(255,255,255,0.75); padding: 40px 20px; text-align: center; font-size: 0.85rem; }
+  footer .footer-logo { font-family: 'Noto Serif KR', serif; font-size: 1.2rem; color: white; margin-bottom: 10px; }
+  footer .footer-logo span { color: var(--gold); }
+</style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://realestate.ephseed.com/article_20261207_1_cofix-types_v2">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="부동산인사이트">
+<meta property="og:title" content="코픽스 뜻 — 신규취급액·잔액·신잔액 차이와 변동금리 반영 언제부터">
+<meta property="og:description" content="코픽스가 무엇이고 신규취급액·잔액·신잔액 세 지표가 어떻게 다른지, 2026년 10월분 수치(3.62%·3.26%·2.93%)와 공시일, 변동금리 주택담보대출 반영 시점을 해설한다.">
+<meta property="og:url" content="https://realestate.ephseed.com/article_20261207_1_cofix-types_v2">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://realestate.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://realestate.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-07T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-07T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2GN2G2QF3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N2GN2G2QF3");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://realestate.ephseed.com/#organization", "name": "부동산인사이트", "url": "https://realestate.ephseed.com/"}, {"@type": "WebSite", "@id": "https://realestate.ephseed.com/#website", "url": "https://realestate.ephseed.com/", "name": "부동산인사이트", "description": "실시간 부동산 뉴스와 정책·시장 분석을 정리한 부동산 정보 사이트", "inLanguage": "ko-KR", "publisher": {"@id": "https://realestate.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://realestate.ephseed.com/article_20261207_1_cofix-types_v2#page", "url": "https://realestate.ephseed.com/article_20261207_1_cofix-types_v2", "headline": "코픽스 뜻 — 신규취급액·잔액·신잔액 차이와 변동금리 반영 언제부터", "description": "코픽스가 무엇이고 신규취급액·잔액·신잔액 세 지표가 어떻게 다른지, 2026년 10월분 수치(3.62%·3.26%·2.93%)와 공시일, 변동금리 주택담보대출 반영 시점을 해설한다.", "inLanguage": "ko-KR", "image": "https://realestate.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://realestate.ephseed.com/#website"}, "datePublished": "2026-12-07", "dateModified": "2026-12-07", "author": {"@id": "https://realestate.ephseed.com/#organization"}, "publisher": {"@id": "https://realestate.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<div class="fixed-sidebar-ad">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-vH50HcSMSOmwFD8o"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+<div style="display: flex; justify-content: center; background: #fff; padding: 10px 0; border-bottom: 1px solid #eee;">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-c1XP1iKah32kfdAU"
+    data-ad-width="728"
+    data-ad-height="90"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">부동산<span>인사이트</span></a>
+    <nav>
+      <a href="#">시장동향</a>
+      <a href="#">정책·규제</a>
+      <a href="#">투자분석</a>
+      <a href="#">법률·세금</a>
+      <a href="#">칼럼</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="category-tag">시장동향</span>
+    <h1>코픽스 뜻<br>신규취급액·잔액·신잔액 차이와 변동금리 반영 언제부터</h1>
+    <p class="subtitle">같은 달에 세 개의 코픽스가 나온다 · 2026년 10월분은 3.62%·3.26%·2.93% · 어느 것에 연동됐는지가 내 이자 변동 속도를 정한다</p>
+    <div class="hero-meta">
+      <span>2026년 12월 7일</span>
+      <span class="author">부동산인사이트 편집팀</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <article>
+
+    <div class="data-box">
+      <div class="data-card"><div class="num">3.62%</div><div class="label">2026년 10월 신규취급액 기준 코픽스 · 전월보다 0.19%p 상승</div></div>
+      <div class="data-card"><div class="num">3.26%</div><div class="label">2026년 10월 잔액 기준 코픽스 · 전월보다 0.11%p 상승</div></div>
+      <div class="data-card"><div class="num">2.93%</div><div class="label">2026년 10월 신잔액 기준 코픽스 · 전월보다 0.14%p 상승</div></div>
+    </div>
+
+    <p>변동금리 주택담보대출 약정서를 보면 금리가 "코픽스 + 가산금리"로 적혀 있다. 그런데 뉴스에서 코픽스가 올랐다고 할 때 어느 코픽스인지, 내 대출이 그중 무엇에 연동돼 있는지는 잘 설명되지 않는다. 코픽스는 하나의 숫자가 아니라 산출 대상이 다른 세 가지 지표이고, 같은 달에도 값이 0.7%p 가까이 벌어진다. 이 글은 코픽스의 뜻과 세 지표의 차이, 공시 일정, 대출금리에 반영되는 시점을 순서대로 해설한다.</p>
+
+    <p>수치는 은행연합회가 2026년 11월 16일 공시한 10월분을 기준으로 한다. 공시값은 매월 새로 나오므로, 이 글의 숫자는 2026년 12월 현재 확인된 가장 최근 값이라는 점을 감안해 읽어야 한다. 12월 15일경 11월분이 공시되면 숫자가 바뀐다.</p>
+
+    <h2>코픽스의 뜻: 8개 은행의 자금조달 비용지수</h2>
+    <p>코픽스(COFIX, Cost of Funds Index)는 국내 주요 은행이 예금·적금·은행채 등으로 자금을 조달할 때 드는 평균 비용을 가중평균해 만든 지수다. 은행연합회가 산출해 공시한다. 대상 은행은 NH농협·신한·우리·SC제일·하나·IBK기업·KB국민·한국씨티은행 8곳이다. 은행이 돈을 빌려 오는 비용이 오르면 코픽스도 오르고, 그 위에 은행이 마진과 신용 위험을 얹은 가산금리를 더해 대출금리가 정해진다.</p>
+    <p>그래서 코픽스는 은행의 조달금리를 반영하는 지표이고, 한국은행 기준금리 자체와는 다르다. 기준금리가 움직이면 시장금리를 거쳐 조달금리가 바뀌고 그것이 코픽스에 반영되는 순서다. 반영 속도는 지표 종류에 따라 크게 다르다.</p>
+
+    <h2>세 지표의 차이: 무엇을 대상으로 평균을 내는가</h2>
+    <table>
+      <thead><tr><th>구분</th><th>산출 대상</th><th>금리 반영 속도</th><th>2026년 10월분</th></tr></thead>
+      <tbody>
+        <tr><td>신규취급액 기준</td><td>해당 월에 새로 조달한 자금</td><td>빠름</td><td>3.62%</td></tr>
+        <tr><td>잔액 기준</td><td>월말 현재 조달 자금 잔액 전체</td><td>느림</td><td>3.26%</td></tr>
+        <tr><td>신잔액 기준</td><td>잔액 기준 대상에 요구불예금 등 기타 조달 자금을 더한 잔액</td><td>느림</td><td>2.93%</td></tr>
+      </tbody>
+    </table>
+    <p>신규취급액 기준은 그 달 새로 들어온 예금과 새로 발행한 은행채의 금리만 평균하므로 시장금리 변화가 곧바로 드러난다. 잔액 기준은 이미 조달해 둔 자금까지 모두 평균에 들어가서 과거에 낮은 금리로 받아 둔 예금이 많으면 서서히 움직인다. 신잔액 기준은 잔액 기준에 이자가 거의 없는 요구불예금, 결제성 자금, 차입금 등을 더해 산출한 지표여서 수준 자체가 가장 낮다. 세 지표는 같은 시점이어도 수준과 변동폭이 다르다. 따라서 수치끼리 직접 비교하지 말고 같은 종류끼리 전월과 비교해야 한다.</p>
+
+    <div class="quote-box">
+      <p>"뉴스에서 코픽스가 올랐다고 할 때는 먼저 어느 코픽스인지 확인해야 한다. 신규취급액 기준 3.62%와 신잔액 기준 2.93%는 같은 달의 서로 다른 숫자다."</p>
+      <cite>— 편집팀 해설</cite>
+    </div>
+
+    <h2>2026년 하반기 흐름: 신규취급액 기준이 먼저 올랐다</h2>
+    <p>은행연합회 공시에 따르면 신규취급액 기준 코픽스는 2026년 8월 3.18%, 9월 3.43%, 10월 3.62%로 두 달 연속 올랐다. 10월 3.62%는 2024년 2월 이후 2년 8개월 만의 최고 수준이다. 같은 달 잔액 기준은 3.26%(+0.11%p), 신잔액 기준은 2.93%(+0.14%p)로 모두 상승했지만 신규취급액 기준의 상승 폭이 가장 컸다. 시장금리 변화가 신규 조달분에 먼저 반영되고 잔액 지표에는 시차를 두고 번지는 전형적인 모습이다.</p>
+    <p>이 흐름은 신규취급액 기준에 연동된 변동금리 대출을 새로 받는 사람에게 먼저 영향을 준다. 반대로 이미 잔액 기준이나 신잔액 기준에 연동된 대출을 쓰는 사람은 시장금리가 오른 뒤 몇 달 지나 금리가 오르고, 금리가 내릴 때도 마찬가지로 늦게 내려간다.</p>
+
+    <h2>공시일과 대출금리 반영 시점</h2>
+    <p>코픽스는 매월 15일에 직전 달 분이 공시된다. 15일이 휴일이면 다음 영업일에 나온다. 2026년 10월분이 11월 16일에 나온 것도 15일이 일요일이어서다. 은행들은 공시 다음 날부터 신규 취급하는 코픽스 연동 변동금리 대출에 그 값을 적용한다. 예를 들어 9월 15일에 8월분이 공시되면 16일부터 새 금리가 쓰인다.</p>
+    <p>이미 받은 대출은 사정이 다르다. 코픽스 연동 대출은 금리 변동 주기가 있어 약정에 정한 주기(보통 6개월이나 12개월 등 상품마다 다름)가 돌아오는 시점에 그때의 코픽스로 금리를 다시 정한다. 따라서 코픽스가 올랐다고 바로 다음 달 이자가 오르는 것이 아니라 내 대출의 금리 변경일에 맞춰 바뀐다. 대출 약정서나 은행 앱에서 연동 지표와 변동 주기를 확인하는 것이 먼저다.</p>
+
+    <div class="quote-box">
+      <p>"코픽스는 공시 다음 날부터 신규 대출에 적용되지만, 기존 대출은 약정된 금리 변경일에 바뀐다. 두 시점을 구분해야 이자 계획이 맞는다."</p>
+      <cite>— 편집팀 해설</cite>
+    </div>
+
+    <h2>코픽스 연동 대출과 금융채·CD 연동의 차이</h2>
+    <p>변동금리 주택담보대출은 코픽스 외에 금융채 5년물 등 시장금리에 연동되는 상품도 있다. 코픽스는 은행이 이미 조달해 둔 자금의 평균 비용이 섞여 있어서 시장금리보다 완만하게 움직이는 경향이 있다. 시장금리에 직접 연동되는 상품은 금리 변화가 더 빠르고 크게 전달된다. 어느 쪽이 유리한지는 금리 방향에 따라 달라지므로 미리 단정할 수 없다. 금리 상승기에는 신규취급액 기준이 불리하게 먼저 움직이고, 하락기에는 반대로 유리하게 먼저 움직인다.</p>
+
+    <h2>제도 평가</h2>
+    <p>코픽스는 은행이 임의로 정한 금리가 아니라 은행연합회가 공시하는 공개 지표라는 점에서 대출금리 산정의 투명성을 높였다. 한편 지표가 세 가지로 갈려 있어 소비자가 연동 지표를 정확히 알고 선택하기 어렵다는 지적이 있다. 같은 변동금리라도 어떤 코픽스인지에 따라 같은 달 금리 차이가 0.5%p 이상 날 수 있으므로, 상품 비교 때는 가산금리뿐 아니라 연동 지표의 종류를 같이 봐야 한다.</p>
+
+    <div class="insight-box">
+      <h3>📋 코픽스 연동 대출을 볼 때 확인할 것</h3>
+      <ul>
+        <li><strong>내 대출이 세 지표 중 무엇에 연동돼 있는지 약정서나 은행 앱에서 확인한다.</strong> 신규취급액·잔액·신잔액 중 하나다.</li>
+        <li><strong>금리 변경 주기와 다음 변경일을 확인한다.</strong> 코픽스가 올랐다고 바로 이자가 오르지 않는다.</li>
+        <li><strong>대출 비교는 지표 종류를 같게 맞춰서 한다.</strong> 신잔액 기준은 수준이 낮아 가산금리가 더 높게 붙는 경우가 많다.</li>
+        <li><strong>공시일(매월 15일, 휴일이면 다음 영업일)을 달력에 적어 둔다.</strong> 신규 대출 실행 시기를 고를 때 참고한다.</li>
+        <li><strong>같은 종류끼리 전월과 비교한다.</strong> 서로 다른 지표의 숫자를 견주면 상승·하락을 잘못 읽는다.</li>
+        <li><strong>변동금리와 고정금리(주기형 포함)는 상환 계획에 맞춰 선택한다.</strong> 금리 방향을 예측해 고르지 않는다.</li>
+      </ul>
+    </div>
+
+    <h2>결론</h2>
+    <p>코픽스는 8개 은행의 자금조달 비용을 평균한 지표이고, 신규취급액 기준·잔액 기준·신잔액 기준 세 가지로 나뉜다. 2026년 10월분은 3.62%·3.26%·2.93%로 모두 올랐으며 시장금리를 먼저 반영하는 신규취급액 기준의 상승 폭이 가장 컸다. 공시는 매월 15일 전후에 나오고 신규 대출에는 다음 날부터, 기존 대출에는 약정된 변경 주기에 반영된다. 내 대출의 연동 지표와 변경일을 아는 것이 이자 변동에 대비하는 출발점이다.</p>
+
+    <div class="hashtags">
+      <span class="hashtag">#코픽스</span>
+      <span class="hashtag">#신규취급액코픽스</span>
+      <span class="hashtag">#잔액기준코픽스</span>
+      <span class="hashtag">#신잔액코픽스</span>
+      <span class="hashtag">#주담대변동금리</span>
+    </div>
+
+    <div class="disclaimer">
+      <strong>면책 고지</strong><br>
+      본 글은 2026년 12월 현재 공개된 은행연합회 공시와 언론 보도를 바탕으로 한 일반 해설이며 금융 자문이 아닙니다. 코픽스 공시값은 매월 바뀌고 대출 상품의 연동 지표·변경 주기·가산금리는 은행과 상품마다 다릅니다. 실제 대출 조건은 약정서와 해당 은행의 안내로 확인하시기 바랍니다.
+    </div>
+  </article>
+
+  <aside class="sidebar">
+    <div class="sidebar-widget">
+      <h3>📌 핵심 요약</h3>
+      <div class="summary-bullet"><div class="dot"></div><div>코픽스는 8개 은행의 자금조달 비용 가중평균 지표</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>신규취급액·잔액·신잔액 세 지표는 산출 대상이 달라 수준이 다르다</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>2026년 10월분: 3.62% · 3.26% · 2.93% (모두 상승)</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>매월 15일 전후 공시, 신규 대출엔 다음 날부터 적용</div></div>
+      <div class="summary-bullet"><div class="dot"></div><div>기존 대출은 약정된 금리 변경 주기에 맞춰 반영</div></div>
+    </div>
+
+    <div class="sidebar-widget">
+      <h3>🔗 관련 기사</h3>
+      <ul>
+        <li><a href="article_20261123_1_housing-affordability-index_v2.html">주택구입부담지수 뜻 — K-HAI 산식과 지수 100 해석, 소득 25.7% 상환 가정</a></li>
+        <li><a href="article_20261030_1_auction-loan-limit_v2.html">경락잔금 LTV 뜻 — 낙찰가 대비 담보가치 적용과 잔금 납부 기한</a></li>
+        <li><a href="article_20261201_1_newborn-special-loan_v2.html">신생아 특례대출 자격 — 출산 2년 이내와 소득 1.3억·순자산 5.11억 상한</a></li>
+        <li><a href="article_20261116_1_supply-demand-index_v2.html">매매수급지수 뜻 — 부동산원 산출식과 KB 매수우위지수 해석</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-widget">
+      <h3>🗂️ 코픽스 세 지표 한눈에</h3>
+      <table style="font-size:0.8rem;">
+        <thead><tr><th>지표</th><th>속도</th></tr></thead>
+        <tbody>
+          <tr><td>신규취급액</td><td>빠름</td></tr>
+          <tr><td>잔액</td><td>느림</td></tr>
+          <tr><td>신잔액</td><td>느림</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </aside>
+
+</div>
+
+<footer>
+  <div class="footer-logo">부동산<span>인사이트</span></div>
+  <p style="margin-top:8px;">© 2026 부동산인사이트. 본 콘텐츠의 무단 전재 및 재배포를 금합니다.</p>
+  <p style="margin-top:6px; font-size:0.78rem;">본 사이트의 모든 정보는 투자 참고용이며 투자 손실에 대한 책임은 투자자 본인에게 있습니다.</p>
+</footer>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#8a949f;background:#f4f7fa;border-top:1px solid #e3e8ee;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
