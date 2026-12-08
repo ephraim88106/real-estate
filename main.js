@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 513,
+    url: 'article_20261208_1_residency-requirement_v2.html',
+    category: '정책',
+    title: '비과세 거주요건 뜻 — 조정대상지역 취득 2년 거주와 잔금일 취득일 판단',
+    summary: '1세대 1주택 양도세 비과세에서 취득 당시 조정대상지역이면 보유기간 중 2년 거주가 필요하다. 취득일은 잔금일과 등기일 중 빠른 날이며, 공고일 이전 계약 예외와 12억 원 초과분 과세 구조를 함께 해설한다.',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-08',
+    title_en: 'Capital Gains Tax Exemption: The 2-Year Residency Requirement in Regulated Areas',
+    summary_en: 'For a one-home household to be exempt from capital gains tax, a home acquired in a designated adjustment area needs two years of residency. The acquisition date is the earlier of balance payment or registration; we also cover the pre-announcement contract exception and the 1.2 billion won threshold.'
+  },
+  {
     id: 512,
     url: 'article_20261207_1_hangangsplit_v2.html',
     category: '시장동향',
