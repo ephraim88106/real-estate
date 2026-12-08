@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 515,
+    url: 'article_20261209_1_auction_v2.html',
+    category: '투자',
+    title: '낙찰가율 94.4%, 21개월 만의 최저…서울 경매장 ‘25억 이상’ 응찰자는 7.7명에서 1.7명으로 증발',
+    summary: '지지옥션 11월 경매동향에서 서울 아파트 낙찰가율이 94.4%로 전월보다 5.7%p 떨어지고 응찰자는 4.0명으로 4년 만에 최소였다. 25억 원 이상 구간에서 경쟁이 사라진 반면 15억 원 이하는 100%를 지켰다. 정책 환경과 투자 시사점을 분석한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-09',
+    title_en: 'Auction Winning-Bid Ratio Hits 94.4%, a 21-Month Low: Bidders for Seoul Homes Above 2.5 Billion Won Plunge From 7.7 to 1.7',
+    summary_en: 'Seoul apartment auction winning-bid ratios fell 5.7 points to 94.4% in November, with bidders averaging 4.0, the fewest in four years. Competition vanished above 2.5 billion won while homes under 1.5 billion held at 100%. We assess the policy backdrop and investment implications.'
+  },
+  {
+    id: 514,
+    url: 'article_20261209_2_mortgage2027_v2.html',
+    category: '해외',
+    title: '모기지 7.21%에 연준 인상 앞둔 미국 주택시장…2027년 전망은 7%대 대 6%대로 갈렸다',
+    summary: '프레디맥 30년 모기지 금리는 7.21%이고 12월 FOMC 인상 확률은 92.6%로 반영됐다. 2027년 금리 전망은 패니메이·MBA·레드핀의 7%대와 골드만삭스의 6.4%로 엇갈린다. 한국 투자자가 금리·환율·세금을 함께 따져야 하는 이유를 짚는다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-09',
+    title_en: 'U.S. Mortgage Rates at 7.21% Ahead of a Fed Hike: 2027 Forecasts Split Between 7% and 6%',
+    summary_en: 'The 30-year mortgage rate is 7.21% and markets price a 92.6% chance of a December Fed hike. 2027 forecasts split between 7%+ (Fannie Mae, MBA, Redfin) and 6.4% (Goldman Sachs). We explain why Korean investors must weigh rates, currency and taxes together.'
+  },
+  {
     id: 513,
     url: 'article_20261208_1_residency-requirement_v2.html',
     category: '정책',
