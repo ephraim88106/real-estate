@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 516,
+    url: 'article_20261210_1_street-housing-requirements_v2.html',
+    category: '재개발',
+    title: '가로주택정비사업 요건 뜻 — 면적 1만㎡·노후 3분의 2와 동의율 75% 구분',
+    summary: '가로주택정비사업의 가로구역 면적 1만㎡ 미만, 노후·불량건축물 3분의 2, 기존 주택 수 요건과 2026년 2월 27일 시행 개정 조합설립 동의율 75%·토지면적 3분의 2를 순서대로 해설한다. 수치는 시·도 조례 확인이 필요하다.',
+    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-10',
+    title_en: 'Street Housing Redevelopment Requirements: 10,000 sq m Area, Two-Thirds Deterioration and 75% Consent',
+    summary_en: 'Explains the area limit, deterioration ratio and housing-count tests for small-scale street housing redevelopment, and the association consent rate of 75% plus two-thirds of land area under the amendment effective Feb 27, 2026. Check local ordinances for exact figures.'
+  },
+  {
     id: 515,
     url: 'article_20261209_1_auction_v2.html',
     category: '투자',
