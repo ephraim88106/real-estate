@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 517,
+    url: 'article_20261211_1_voluntary-vs-compulsory-auction_v2.html',
+    category: '투자',
+    title: '임의경매 강제경매 뜻 — 신청 근거·집행권원과 낙찰자 소유권 효력',
+    summary: '임의경매는 근저당권 같은 담보권 실행, 강제경매는 확정판결 등 집행권원에 기초한다. 신청 서류와 채무자의 다툼 수단, 담보권이 없었을 때 낙찰자 소유권의 안정성 차이를 해설하고 입찰 전 확인 순서를 제시한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-11',
+    title_en: 'Voluntary vs Compulsory Auction in Korea: Filing Basis, Enforceable Title and Effect on the Buyer\'s Ownership',
+    summary_en: 'Voluntary auctions enforce a security interest such as a mortgage, while compulsory auctions rest on an enforceable title such as a final judgment. Covers filing documents, debtor remedies and how ownership of the winning bidder is affected. General explanation only.'
+  },
+  {
     id: 516,
     url: 'article_20261210_1_street-housing-requirements_v2.html',
     category: '재개발',
