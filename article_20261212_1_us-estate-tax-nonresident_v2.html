@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form 706-NA 신고 대상 — 비거주자 상속세 계산과 세액공제 1만 3천 | 부동산인사이트</title>
+<meta name="description" content="한국 거주자가 미국 부동산을 물려줄 때 적용되는 미국 연방 상속세의 신고 문턱 6만 달러, 공제액 1만 3천 달러, 18~40% 누진세율을 예시 계산과 함께 해설한다.">
+<meta name="google-adsense-account" content="ca-pub-9118774019383180">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9118774019383180" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #0D2B55;
+    --gold: #F4A52D;
+    --accent: #006E8A;
+    --accent-light: #e0f4fa;
+    --text: #1a1a2e;
+    --text-muted: #555;
+    --bg: #f8f9fa;
+    --card-bg: #fff;
+    --border: #e0e0e0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Noto Sans KR', sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; }
+  a { color: inherit; text-decoration: none; }
+
+  /* Header */
+  header {
+    background: var(--primary);
+    position: sticky; top: 0; z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  }
+  .header-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 20px;
+  }
+  .logo { font-family: 'Noto Serif KR', serif; font-size: 1.5rem; color: #fff; font-weight: 700; }
+  .logo span { color: var(--gold); }
+  nav { display: flex; gap: 24px; }
+  nav a { color: rgba(255,255,255,0.8); font-size: 0.9rem; font-weight: 500; transition: color 0.2s; }
+  nav a:hover { color: var(--gold); }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #003A4A 0%, #006E8A 55%, #003A4A 100%);
+    padding: 60px 20px 50px;
+    color: #fff;
+  }
+  .hero-inner { max-width: 1200px; margin: 0 auto; }
+  .cat-tag {
+    display: inline-block; background: var(--accent);
+    color: #fff; padding: 4px 14px; border-radius: 20px;
+    font-size: 0.8rem; font-weight: 700; letter-spacing: 1px;
+    text-transform: uppercase; margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+    font-weight: 700; line-height: 1.4;
+    margin-bottom: 16px; color: #fff;
+  }
+  .hero-meta { font-size: 0.85rem; color: rgba(255,255,255,0.7); }
+  .hero-meta span { margin-right: 16px; }
+
+  /* Layout */
+  .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+  .layout { display: grid; grid-template-columns: 1fr 300px; gap: 40px; }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+
+  /* Article */
+  article { background: var(--card-bg); border-radius: 12px; padding: 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+
+  /* Data cards */
+  .data-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin: 28px 0; }
+  @media (max-width: 600px) { .data-cards { grid-template-columns: 1fr; } }
+  .data-card {
+    background: var(--accent-light);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px; padding: 20px;
+    text-align: center;
+  }
+  .data-card .num { font-size: 2rem; font-weight: 700; color: var(--accent); font-family: 'Noto Serif KR', serif; }
+  .data-card .label { font-size: 0.82rem; color: var(--text-muted); margin-top: 6px; }
+
+  article h2 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1.3rem; font-weight: 700;
+    margin: 36px 0 16px;
+    border-left: 4px solid var(--accent);
+    padding-left: 14px; color: var(--primary);
+  }
+  article p { margin-bottom: 18px; font-size: 0.98rem; color: #2a2a3a; }
+
+  .quote-box {
+    background: var(--accent-light);
+    border-left: 5px solid var(--accent);
+    padding: 24px 28px; margin: 28px 0;
+    border-radius: 0 10px 10px 0;
+    font-family: 'Noto Serif KR', serif;
+    font-style: italic; font-size: 1.05rem;
+    color: #1a3a4a; line-height: 1.9;
+  }
+  .quote-box cite { display: block; margin-top: 10px; font-size: 0.82rem; font-style: normal; color: var(--accent); font-weight: 700; }
+
+  article ul { padding-left: 0; margin: 16px 0 20px; list-style: none; }
+  article ul li {
+    padding: 8px 0 8px 28px; position: relative;
+    font-size: 0.95rem; border-bottom: 1px solid #f0f0f0;
+  }
+  article ul li::before { content: "▸"; position: absolute; left: 6px; color: var(--accent); font-weight: 700; }
+
+  .disclaimer {
+    background: #f5f5f5; border: 1px solid var(--border);
+    border-radius: 8px; padding: 18px 22px;
+    font-size: 0.8rem; color: var(--text-muted);
+    margin-top: 36px; line-height: 1.7;
+  }
+
+  /* Sidebar */
+  .sidebar { }
+  .sidebar-card {
+    background: var(--card-bg); border-radius: 12px;
+    padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    margin-bottom: 24px;
+  }
+  .sidebar-card h3 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1rem; font-weight: 700;
+    color: var(--primary); margin-bottom: 16px;
+    border-bottom: 2px solid var(--accent); padding-bottom: 10px;
+  }
+  .sidebar-card ul { list-style: none; }
+  .sidebar-card ul li {
+    padding: 8px 0; border-bottom: 1px solid #f0f0f0;
+    font-size: 0.88rem; color: #333;
+  }
+  .sidebar-card ul li::before { content: "▸ "; color: var(--accent); font-weight: 700; }
+  .related-item { padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+  .related-item a { font-size: 0.88rem; font-weight: 500; color: #333; display: block; margin-bottom: 4px; }
+  .related-item a:hover { color: var(--accent); }
+  .related-item span { font-size: 0.75rem; color: var(--text-muted); }
+
+  .compare-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  .compare-table th { background: var(--accent); color: #fff; padding: 8px; text-align: center; }
+  .compare-table td { padding: 8px; border-bottom: 1px solid #eee; text-align: center; }
+  .compare-table tr:nth-child(even) { background: var(--accent-light); }
+
+  /* Footer */
+  footer { background: var(--primary); color: rgba(255,255,255,0.7); padding: 30px 20px; margin-top: 60px; text-align: center; font-size: 0.85rem; }
+  footer .footer-logo { font-family: 'Noto Serif KR', serif; font-size: 1.3rem; color: #fff; margin-bottom: 10px; }
+  footer .footer-logo span { color: var(--gold); }
+
+  .fixed-sidebar-ad { position: fixed; top: 150px; right: 20px; z-index: 1000; }
+  @media (max-width: 1400px) { .fixed-sidebar-ad { display: none; } }
+</style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://realestate.ephseed.com/article_20261212_1_us-estate-tax-nonresident_v2">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="부동산인사이트">
+<meta property="og:title" content="Form 706-NA 신고 대상 — 비거주자 상속세 계산과 세액공제 1만 3천 | 부동산인사이트">
+<meta property="og:description" content="한국 거주자가 미국 부동산을 물려줄 때 적용되는 미국 연방 상속세의 신고 문턱 6만 달러, 공제액 1만 3천 달러, 18~40% 누진세율을 예시 계산과 함께 해설한다.">
+<meta property="og:url" content="https://realestate.ephseed.com/article_20261212_1_us-estate-tax-nonresident_v2">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://realestate.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://realestate.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-12T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-12T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2GN2G2QF3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-N2GN2G2QF3");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://realestate.ephseed.com/#organization", "name": "부동산인사이트", "url": "https://realestate.ephseed.com/"}, {"@type": "WebSite", "@id": "https://realestate.ephseed.com/#website", "url": "https://realestate.ephseed.com/", "name": "부동산인사이트", "description": "실시간 부동산 뉴스와 정책·시장 분석을 정리한 부동산 정보 사이트", "inLanguage": "ko-KR", "publisher": {"@id": "https://realestate.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://realestate.ephseed.com/article_20261212_1_us-estate-tax-nonresident_v2#page", "url": "https://realestate.ephseed.com/article_20261212_1_us-estate-tax-nonresident_v2", "headline": "트럼프 관세 충격에 외국인 미국 부동산 투자 19% 급감… 한국인은 지금 어디에 베팅해야 하나 | 부동산인사이트", "description": "2026년 미국 부동산 시장에서 외국인 투자가 급감하는 가운데, 한국 투자자들이 선택해야 할 해외 부동산 전략을 심층 분석합니다.", "inLanguage": "ko-KR", "image": "https://realestate.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://realestate.ephseed.com/#website"}, "datePublished": "2026-11-15", "dateModified": "2026-11-15", "author": {"@id": "https://realestate.ephseed.com/#organization"}, "publisher": {"@id": "https://realestate.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<div class="fixed-sidebar-ad">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit = "DAN-vH50HcSMSOmwFD8o"
+    data-ad-width = "160"
+    data-ad-height = "600"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+<div style="display: flex; justify-content: center; background: #fff; padding: 10px 0; border-bottom: 1px solid #eee;">
+  <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit = "DAN-c1XP1iKah32kfdAU"
+    data-ad-width = "728"
+    data-ad-height = "90"></ins>
+  <script type="text/javascript" src="//t1.daumcdn.net/kas/static/ba.min.js" async></script>
+</div>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">부동산<span>인사이트</span></div>
+    <nav>
+      <a href="#">시장동향</a>
+      <a href="#">정책·규제</a>
+      <a href="#">투자분석</a>
+      <a href="#">법률·세금</a>
+      <a href="#">칼럼</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="cat-tag">🌐 해외부동산</div>
+    <h1>Form 706-NA 신고 대상 — 비거주자 상속세 계산과 세액공제 1만 3천</h1>
+    <div class="hero-meta">
+      <span>✍ 부동산인사이트 편집팀</span>
+      <span>📅 2026년 12월 12일</span>
+      <span>🏷 #해외부동산 #미국부동산 #상속세 #Form706NA #한국인투자</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="layout">
+    <article>
+      <div class="data-cards">
+        <div class="data-card"><div class="num">$60,000</div><div class="label">미국 내 자산이 이 금액을 넘으면<br>Form 706-NA 신고 대상</div></div>
+        <div class="data-card"><div class="num">$13,000</div><div class="label">비거주 외국인 통합세액공제<br>(6만 달러분 세액에 해당)</div></div>
+        <div class="data-card"><div class="num">18~40%</div><div class="label">연방 상속세 누진세율<br>(100만 달러 초과분 40%)</div></div>
+      </div>
+
+      <p>미국 주택이나 콘도를 산 한국 거주자가 가장 늦게 확인하는 세금이 상속세다. 취득세와 재산세, 임대소득세는 매년 고지서가 오지만 상속세는 소유자가 사망해야 비로소 나타난다. 그리고 그 순간 가족이 마주하는 숫자는 한국의 상속공제 감각과 전혀 다르다. 미국 시민권자와 영주권자는 2026년 기준 1,500만 달러 안팎의 큰 면세 한도를 쓰지만, 미국 시민도 거주자도 아닌 외국인에게 열려 있는 공제는 사실상 6만 달러 수준이다.</p>
+      <p>이 글은 미국 국세청(IRS)의 비거주 외국인 상속세 안내와 Form 706-NA 지침(2025년 9월 개정판)을 바탕으로, 한국 거주자가 미국 부동산을 보유한 채 사망했을 때 세액이 어떻게 산정되는지를 순서대로 따라간다. 세율과 공제액은 2026년 12월 시점 연방법 기준이며, 주(州) 상속세는 따로 붙을 수 있다.</p>
+
+      <h2>누가 ‘비거주 외국인’인가 — 국적이 아니라 domicile</h2>
+      <p>미국 상속세에서 비거주 외국인(NRNC, nonresident not a citizen)은 사망 당시 미국 시민이 아니고 미국에 domicile(주소지)도 없는 사람이다. IRS는 소득세 거주 판정(체류 일수)과 상속세 판정이 다르다고 명시한다. 상속세에서는 ‘머물 곳을 영구히 옮길 의사’가 핵심이며, 비자 종류나 체류 일수는 판단 요소일 뿐 결정 요건이 아니다. 한국에 가족·직장·주거를 두고 미국에는 투자용 주택만 있다면 대체로 비거주 외국인으로 본다.</p>
+      <p>이 구분이 중요한 이유는 과세 범위 때문이다. 시민과 거주자는 전 세계 재산에 과세되지만, 비거주 외국인은 미국 내 소재(situs) 자산에만 과세된다. 한국 예금과 한국 부동산은 미국 상속세 계산에 들어가지 않는다.</p>
+
+      <h2>미국 내 자산으로 보는 것 — 부동산·동산·미국 법인 주식</h2>
+      <p>미국에 있는 부동산과 유형 동산은 당연히 과세 대상이다. 여기에 미국 법인의 주식도 증권사 계좌가 어디에 있든 미국 내 자산으로 잡힌다. 반면 은행 예금은 일정 조건에서 제외되고, 미국 법인이 아닌 외국 법인 주식은 포함되지 않는다. 이 차이 때문에 일부 투자자는 미국 부동산을 개인 명의가 아니라 외국 법인 구조로 보유하는 방안을 검토하지만, 취득 단계의 세금과 한국 해외직접투자 신고, 미국 소득세 문제가 얽혀 있어 상속세 하나만 보고 결정할 일은 아니다.</p>
+
+      <div class="quote-box">
+        비거주 외국인의 신고 문턱 6만 달러는 1988년 이후 바뀌지 않았고 물가에 연동되지도 않는다.
+        <cite>— IRS, 비거주 외국인 상속세 안내 요지</cite>
+      </div>
+
+      <h2>세액 산정 순서 — 총재산에서 공제, 세율표, 세액공제까지</h2>
+      <p>계산은 네 단계다. 첫째, 사망일 시가로 미국 내 자산의 총액(gross estate)을 구한다. 둘째, 허용되는 공제를 뺀다. 비거주 외국인은 채무와 비용을 전부 공제받지 못하고, 전 세계 재산 대비 미국 내 재산 비율만큼만 공제한다. 예를 들어 전 세계 재산이 20억 원이고 그중 미국 부동산이 5억 원이면 비율은 25%이므로, 담보대출 등 채무도 25%분만 공제 대상이다. 셋째, 과세표준에 누진세율표를 적용한다. 넷째, 통합세액공제 13,000달러를 뺀다.</p>
+      <p>연방 상속세율표는 처음 1만 달러까지 18%에서 시작해 단계별로 오르며, 100만 달러를 넘는 구간부터는 40%다. 구간별 누적 세액은 10만 달러에서 2만 3,800달러, 25만 달러에서 7만 800달러, 50만 달러에서 15만 5,800달러, 75만 달러에서 24만 8,300달러, 100만 달러에서 34만 5,800달러다. 비거주 외국인의 13,000달러 공제는 과세표준 6만 달러에 해당하는 세액과 같다. 그래서 흔히 ‘6만 달러 공제’라고 부른다.</p>
+
+      <h2>예시 계산 — 부동산 30만·50만·100만 달러</h2>
+      <p>채무가 없고 미국 내 자산이 부동산뿐이라고 단순화하면 세액은 다음과 같다.</p>
+      <ul>
+        <li><strong>30만 달러 보유</strong> — 세율표상 산출세액 87,800달러에서 13,000달러를 빼면 74,800달러. 실효 부담은 약 24.9%</li>
+        <li><strong>50만 달러 보유</strong> — 산출세액 155,800달러에서 13,000달러를 빼면 142,800달러. 실효 약 28.6%</li>
+        <li><strong>100만 달러 보유</strong> — 산출세액 345,800달러에서 13,000달러를 빼면 332,800달러. 실효 약 33.3%</li>
+      </ul>
+      <p>환율을 1달러 1,400원으로 단순 가정하면 50만 달러 주택의 세액은 약 2억 원이다. 같은 가액의 한국 부동산을 자녀가 상속할 때 일괄공제와 배우자공제를 쓰는 경우와 비교하면 부담이 훨씬 무겁다. 가족이 현금을 마련하지 못하면 주택을 급히 팔아야 하고, 이때 FIRPTA 원천징수까지 겹치면 유동성이 더 빠듯해진다.</p>
+
+      <div class="quote-box">
+        미국 상속세의 가장 큰 변수는 세율이 아니라 ‘공제가 거의 없다’는 사실이다.
+        <cite>— 편집팀 해설</cite>
+      </div>
+
+      <h2>신고와 납부 — 사망 후 9개월, 연장해도 납부는 그대로</h2>
+      <p>미국 내 자산(생전 증여로 쓴 면제액 포함)이 6만 달러를 넘으면 유언집행자가 Form 706-NA를 제출한다. 기한은 사망일로부터 9개월이고, 신고 기한을 연장받아도 세금 납부 기한은 원래 9개월 시점이므로 늦으면 이자와 가산세가 붙는다. 이때 미국 내 자산을 처분하려면 IRS가 발급하는 이전 증명서(transfer certificate)가 필요한 경우가 있어, 사망 직후 절차가 부동산 매각 일정을 좌우한다.</p>
+      <p>한미 간에는 별도의 상속세·증여세 조약이 있어 일부 규정이 달라질 수 있다. 조약을 근거로 신고할 때는 Form 8833을 첨부하고, 조약국에 제출한 상속세 신고서 사본도 붙여야 한다. 조약상 공제 범위는 원문과 세무 전문가 확인이 필요하다.</p>
+
+      <h2>한국 쪽 세금 — 미국에서 낸 상속세는 한국에서 어떻게 되나</h2>
+      <p>한국 거주자가 사망하면 한국 상속세는 국내외 전 재산에 부과된다. 미국 부동산도 한국 상속세 과세가액에 포함되며, 한국 세율은 10~50% 누진이다. 이중과세를 줄이기 위해 외국에서 실제 낸 상속세는 상속세 및 증여세법상 외국납부세액공제로 일정 한도 안에서 공제받을 수 있다. 다만 공제 한도는 한국 산출세액 중 해당 외국 재산 비율분으로 제한되므로, 미국 세액이 더 크면 차액은 환급되지 않는다. 신고·납부 시한과 환율 적용일은 두 나라가 달라 이중 일정 관리가 필요하다.</p>
+
+      <h2>생전 대비 — 증여·법인·보험을 비교하는 순서</h2>
+      <p>비거주 외국인이 미국 내 무형자산을 증여하면 미국 증여세가 과세되지 않는 경우가 많지만, 미국 소재 부동산의 증여는 증여세 대상이다. 따라서 ‘죽기 전에 자녀에게 넘기면 된다’는 단순 공식은 성립하지 않는다. 한국에서도 증여받은 자녀에게 증여세가 부과되고 해외 부동산 증여는 별도 신고 의무가 있다. 결국 세 갈래, 즉 부동산 보유 구조 조정, 상속세 재원 확보용 생명보험, 지분 분산 보유를 비용과 함께 비교하는 작업이 필요하다.</p>
+
+      <h2>실수요자·투자자 시사점</h2>
+      <ul>
+        <li><strong>취득 단계에서 상속을 계산한다</strong> — 6만 달러만 공제된다는 전제로 세후 순자산을 따져 본다</li>
+        <li><strong>채무 공제는 비율분만 인정</strong> — 미국 담보대출이 있어도 전액 공제되지 않는다</li>
+        <li><strong>유동성 확보</strong> — 사망 9개월 내 납부할 현금(예금·보험)을 별도로 마련한다</li>
+        <li><strong>유언과 위임 서류</strong> — 미국 법원 검인(probate) 절차를 줄이도록 신탁·명의 구조를 전문가와 설계한다</li>
+        <li><strong>한국 신고와 병행</strong> — 미국 납부 영수증을 보관해 한국 외국납부세액공제에 쓴다</li>
+        <li><strong>법인 보유는 신중히</strong> — 외국 법인 구조는 상속세를 줄일 수 있어도 취득·운영 세금이 늘 수 있다</li>
+      </ul>
+
+      <h2>결론</h2>
+      <p>미국 부동산은 임대수익과 환차익으로 평가하기 쉽지만, 보유 기간의 끝에 있는 상속세가 총수익을 크게 깎는다. 6만 달러라는 숫자 하나가 상속인의 선택지를 바꾼다. 투자 전에 미국 내 자산 규모, 채무 구조, 한국 세금과의 이중 일정을 한 장의 표로 그려 보는 것이 가장 쉬운 대비다.</p>
+
+      <div class="disclaimer">
+        ⚠️ <strong>면책 고지:</strong> 본 글은 IRS 공개 자료(2025년 9월 개정 Form 706-NA 지침 등)와 2026년 12월 시점 연방법을 바탕으로 한 일반 정보이며 세무·법률 자문이 아니다. 주(州) 상속세, 조약 적용, 개인별 domicile 판정에 따라 실제 세액은 달라질 수 있으므로 미국 및 한국 세무 전문가와 확인한 뒤 진행해야 한다. 예시 계산은 채무·기타 공제를 단순화했다.
+      </div>
+    </article>
+
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <h3>📌 핵심 요약</h3>
+        <ul>
+          <li>비거주 외국인은 미국 내 자산에만 연방 상속세 과세</li>
+          <li>신고 문턱 6만 달러, 통합세액공제 13,000달러</li>
+          <li>세율 18~40% 누진, 50만 달러 보유 시 실효 약 28.6%</li>
+          <li>사망 후 9개월 내 Form 706-NA 신고·납부</li>
+          <li>한국 상속세에서 외국납부세액공제로 이중과세 완화</li>
+        </ul>
+      </div>
+      <div class="sidebar-card">
+        <h3>🔗 관련 기사</h3>
+        <div class="related-item"><a href="article_20261211_1_voluntary-vs-compulsory-auction_v2">임의경매 강제경매 뜻 — 신청 근거·집행권원과 낙찰자 소유권 효력</a><span>투자분석 | 2026.12.11</span></div>
+        <div class="related-item"><a href="https://realestate.ephseed.com/">부동산인사이트 홈에서 해외부동산 기사 보기</a><span>해외부동산</span></div>
+      </div>
+      <div class="sidebar-card">
+        <h3>🧮 실효 부담 예시</h3>
+        <table class="compare-table">
+          <thead><tr><th>보유액</th><th>세액</th><th>실효</th></tr></thead>
+          <tbody>
+            <tr><td>$30만</td><td>$74,800</td><td>24.9%</td></tr>
+            <tr><td>$50만</td><td>$142,800</td><td>28.6%</td></tr>
+            <tr><td>$100만</td><td>$332,800</td><td>33.3%</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:0.75rem; color:#999; margin-top:8px;">채무·주 세금 제외, 편집팀 단순 계산.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">부동산<span>인사이트</span></div>
+  <p>© 2026 부동산인사이트 | 본 사이트의 콘텐츠는 정보 제공 목적이며 투자 조언이 아닙니다.</p>
+</footer>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#8a949f;background:#f4f7fa;border-top:1px solid #e3e8ee;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>

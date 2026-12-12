@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 518,
+    url: 'article_20261212_1_us-estate-tax-nonresident_v2.html',
+    category: '해외',
+    title: 'Form 706-NA 신고 대상 — 비거주자 상속세 계산과 세액공제 1만 3천',
+    summary: '미국 시민도 거주자도 아닌 사람이 미국 부동산을 보유한 채 사망하면 미국 내 자산 6만 달러 초과분에 연방 상속세가 신고 대상이 된다. 18~40% 누진세율, 13,000달러 공제, 채무 비례 공제와 한국 외국납부세액공제까지 예시 계산으로 해설한다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-12',
+    title_en: 'Form 706-NA Filing: US Estate Tax for Nonresident Aliens Owning US Property',
+    summary_en: 'Nonresident non-citizens owning US real estate face federal estate tax on US-situs assets above a $60,000 filing threshold, with a $13,000 credit and 18-40% graduated rates. Covers worked examples, debt apportionment and Korean foreign tax credit. General explanation only.'
+  },
+  {
     id: 517,
     url: 'article_20261211_1_voluntary-vs-compulsory-auction_v2.html',
     category: '투자',
