@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 519,
+    url: 'article_20261213_1_standard-value-acq-tax_v2.html',
+    category: '칼럼',
+    title: '시가표준액 뜻 — 취득세 과세표준과 공시가격 구분',
+    summary: '시가표준액은 지방세법이 정한 지방세 계산용 가액이다. 토지·주택은 공시가격, 건축물은 지자체 산정액을 쓰며, 취득세는 매매·증여·상속에 따라 과세표준이 갈린다.',
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-13',
+    title_en: 'What Is Standard Value (Sipyo)? Acquisition Tax Base vs Official Price',
+    summary_en: 'Standard value is the property value set by the Local Tax Act for local taxes. Land and housing use the official price, buildings use a locally computed value, and the acquisition tax base differs for purchase, gift and inheritance.'
+  },
+  {
     id: 518,
     url: 'article_20261212_1_us-estate-tax-nonresident_v2.html',
     category: '해외',
