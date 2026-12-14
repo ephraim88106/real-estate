@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 520,
+    url: 'article_20261214_1_demolished-housing_v2.html',
+    category: '시장동향',
+    title: '멸실 뜻 — 철거 신고·건축물대장 말소 순서와 재고 순증',
+    summary: '멸실은 주택 용도 건축물이 철거 또는 소실돼 건축물대장에서 말소되는 것입니다. 철거와 멸실의 구분, 신고·말소·멸실등기 순서, 준공에서 멸실을 빼는 주택 재고 순증의 구조를 해설합니다.',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-14',
+    title_en: 'What Demolition Registration Means: Reporting, Register Cancellation and Net Housing Stock',
+    summary_en: 'Explains how demolished homes are removed from the building register, the report-to-deregistration sequence, and how completions minus demolitions give net housing stock.'
+  },
+  {
     id: 519,
     url: 'article_20261213_1_standard-value-acq-tax_v2.html',
     category: '칼럼',
