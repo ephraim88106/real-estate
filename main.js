@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 522,
+    url: 'article_20261215_1_subscription_v2.html',
+    category: '분양',
+    title: '12월 2만3천 가구 분양 예고, 11월엔 계획의 56%만 나왔다: 청약 일정 믿어도 될까',
+    summary: '직방 집계 12월 전국 분양 예정은 2만3,223가구지만 11월 실제 분양은 계획의 56%에 그쳤다. 서울 일반분양의 69%가 몰린 디에이치 반포124는 분양가 재심의 변수까지 안고 있다. 금리 인상 속 청약 전략을 짚었다.',
+    image: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-15',
+    title_en: 'December Presale Plan Hits 23,000 Units, But Only 56% of November Plans Materialized',
+    summary_en: 'Zigbang counts 23,223 apartments planned for December, yet only 56% of November plans actually launched. Nearly 70% of Seoul general sales hinge on one Banpo complex awaiting a price review, while the base rate hike clouds subscription demand.'
+  },
+  {
+    id: 521,
+    url: 'article_20261215_2_redevelopment_v2.html',
+    category: '재개발',
+    title: '대통령 "재개발 반쯤 강제로 공공이"…서울 이주 17.9만 가구 전월세 폭탄 막을 수 있나',
+    summary: '이재명 대통령이 재건축·재개발의 시기 쏠림과 공공 주도 방식을 언급했다. 서울은 5년간 207곳 17만9천 가구가 이주하는데, 전월세 매물은 16.5% 줄고 2028년 입주는 31.4% 급감할 전망이다. 시기 분산의 조건을 분석했다.',
+    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-15',
+    title_en: 'President Urges Public-Led Redevelopment as 179,000 Seoul Households Face Relocation',
+    summary_en: 'The president warned that clustered redevelopment can destabilize rental and housing prices. Seoul expects 179,310 households to relocate across 207 districts through 2030, while rental listings are down 16.5% and 2028 move-ins may fall 31.4%.'
+  },
+  {
     id: 520,
     url: 'article_20261214_1_demolished-housing_v2.html',
     category: '시장동향',
