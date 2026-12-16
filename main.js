@@ -85,6 +85,30 @@ const i18n = {
 
 const articles = [
   {
+    id: 524,
+    url: 'article_20261216_1_wolse_v2.html',
+    category: '투자',
+    title: '월세가 전세를 처음 앞질렀다…전환율 4.33%, 서울 세입자 연 370만 원 더 낸다',
+    summary: 'KB부동산 기준 서울 아파트 전월세전환율이 4.33%로 2017년 9월 이후 최고를 기록하고, 1~9월 월세 비중이 51.0%로 전세를 처음 추월했다. 전환율과 임대수익률의 차이, 투자자가 점검할 포인트를 분석한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-16',
+    title_en: 'Monthly Rent Overtakes Jeonse for the First Time: Conversion Rate at 4.33%, Seoul Tenants Pay About 3.7 Million Won More a Year',
+    summary_en: 'Seoul apartment jeonse-to-monthly-rent conversion rate hit 4.33% per KB, the highest since September 2017, while monthly rent reached 51.0% of leases in January-September, surpassing jeonse for the first time. We analyze why conversion rates differ from rental yields.'
+  },
+  {
+    id: 523,
+    url: 'article_20261216_2_us2027_v2.html',
+    category: '해외',
+    title: '美 모기지 7%대 고착…2027년 주택 거래 1995년 이후 최저 전망, 한국인 미국 투자 괜찮을까',
+    summary: 'Realtor.com은 2027년 미국 기존주택 판매를 389만 채로 1995년 이후 최저로 전망했다. 모기지 금리는 6.9%(Realtor.com)와 7% 초과(MBA)로 엇갈리며, 환율과 보유비용을 감안한 한국인 투자자의 점검 포인트를 짚는다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-16',
+    title_en: 'US Mortgage Rates Stuck Above 7%: 2027 Home Sales Seen at Lowest Since 1995 - Is It Time for Korean Investors?',
+    summary_en: 'Realtor.com forecasts 3.89 million US existing-home sales in 2027, the lowest since 1995, while rate forecasts diverge between 6.9% (Realtor.com) and above 7% (MBA). We review what Korean investors should check, including FX and holding costs.'
+  },
+  {
     id: 522,
     url: 'article_20261215_1_subscription_v2.html',
     category: '분양',
