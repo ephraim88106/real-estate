@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 525,
+    url: 'article_20261217_1_sale-application-period_v2.html',
+    category: '재개발',
+    title: '분양신청 기간 뜻 — 통지 후 30~60일·연장 20일과 미신청 시 현금청산 순서',
+    summary: '재개발·재건축 분양신청은 사업시행계획인가 고시 후 120일 이내 통지·공고로 시작해 30일 이상 60일 이내 기간 동안 받는다. 20일 연장, 미신청 시 90일 협의와 60일 재결 신청, 재신청 가능 범위를 도시정비법 제72·73조 중심으로 해설한다.',
+    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-17',
+    title_en: 'Redevelopment Sale Application Period: 30-60 Days After Notice, 20-Day Extension and the Cash Settlement Sequence',
+    summary_en: 'Explains the sale application window under Articles 72-73 of the Urban Redevelopment Act: notice within 120 days of project approval, a 30-60 day period, one 20-day extension, and the 90-day negotiation that follows for owners who do not apply.'
+  },
+  {
     id: 524,
     url: 'article_20261216_1_wolse_v2.html',
     category: '투자',
