@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 526,
+    url: 'article_20261218_1_sale-item-statement_v2.html',
+    category: '투자',
+    title: '매각물건명세서 뜻 — 기재사항 4가지와 입찰 전 읽는 순서',
+    summary: '매각물건명세서는 경매 법원이 민사집행법 제105조에 따라 작성하는 문서로 부동산 표시, 점유자 진술, 인수되는 권리, 지상권 개요를 담고 매각기일 1주 전까지 법원에 비치된다. 임차인 대항력 대조와 하자 시 매각불허가 사유까지 읽는 순서로 해설한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-18',
+    title_en: 'Sale Item Statement in Korean Court Auctions: Four Required Entries and How to Read Them Before Bidding',
+    summary_en: 'Explains the court-prepared sale item statement under Article 105 of the Civil Execution Act: the four required entries, the one-week-before-sale filing rule, how to compare tenant move-in dates with the senior lien date, and when defects can lead to refusal of the sale.'
+  },
+  {
     id: 525,
     url: 'article_20261217_1_sale-application-period_v2.html',
     category: '재개발',
