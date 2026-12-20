@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 527,
+    url: 'article_20261220_1_joint-vs-sole-ownership_v2.html',
+    category: '칼럼',
+    title: '공동명의 단독명의 비교 — 지분 비율별 세금 계산과 유불리 분기점',
+    summary: '부부 공동명의와 단독명의는 양도소득 기본공제 250만 원 두 번 적용, 2026년분 종부세 인당 9억 공제와 1주택 특례 12억, 건강보험 피부양자 재산 요건에서 갈린다. 비과세 12억 한도와 증여 비용까지 현행 구조로 해설한다.',
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-20',
+    title_en: 'Joint vs Sole Home Ownership in Korea: How Taxes Differ by Ownership Share',
+    summary_en: 'Compares joint and sole ownership of a Korean home: capital gains basic deduction applied twice, 2026 comprehensive real estate tax deductions of 9 billion won each versus the 12 billion won single-home election, health insurance dependent asset tests, and gift costs of changing title.'
+  },
+  {
     id: 526,
     url: 'article_20261218_1_sale-item-statement_v2.html',
     category: '투자',
