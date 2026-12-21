@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 528,
+    url: 'article_20261221_1_expected-move-in-volume_v2.html',
+    category: '시장동향',
+    title: '입주예정물량 뜻 — 2년 추정 방식과 인허가·착공·준공 통계 구분',
+    summary: '입주예정물량은 30세대 이상 공동주택의 향후 2년 입주량을 추정한 값이고, 인허가·착공·준공은 이미 확정된 행정 실적이다. 집계 대상과 시차, 숫자를 읽을 때 확인할 점을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-21',
+    title_en: 'Expected Move-in Volume in Korea: How the 2-Year Estimate Differs from Permit, Start and Completion Data',
+    summary_en: 'Explains expected move-in volume, a two-year estimate for multi-unit housing of 30 or more units, and how it differs from confirmed permit, construction start and completion statistics, including lags and scope.'
+  },
+  {
     id: 527,
     url: 'article_20261220_1_joint-vs-sole-ownership_v2.html',
     category: '칼럼',
