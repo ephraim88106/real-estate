@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 529,
+    url: 'article_20261222_1_transaction-report-deadline_v2.html',
+    category: '정책',
+    title: '매매 거래신고 기한 뜻 — 계약일 30일 산정과 해제 신고·과태료 구분',
+    summary: '매매계약 신고는 계약 체결일부터 30일 이내이며, 해제 신고를 빠뜨리거나 늦게 신고하면 과태료 대상이다. 기산일, 공동신고, 해제 신고, 과태료 구조를 법령 기준으로 해설한다.',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-22',
+    title_en: 'Real Estate Sale Transaction Report Deadline in Korea: 30 Days from Contract, Cancellation Reports and Fines',
+    summary_en: 'Explains the 30-day deadline from the contract date for reporting a Korean property sale, who files, the cancellation report, and how fines are structured under the Real Estate Transaction Reporting Act.'
+  },
+  {
     id: 528,
     url: 'article_20261221_1_expected-move-in-volume_v2.html',
     category: '시장동향',
