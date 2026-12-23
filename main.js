@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 530,
+    url: 'article_20261223_1_recruit-notice-reading_v2.html',
+    category: '분양',
+    title: '입주자모집공고 뜻 — 승인 5일·공고 10일 전과 공고문 읽는 순서',
+    summary: '입주자모집공고는 지자체 승인을 받아 최초 접수일 10일 전까지 내는 분양 공식 문서다. 승인 기한, 공고 시점, 단지 주요정보·자격·공급금액 읽는 순서와 정정공고 확인법을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-23',
+    title_en: 'Korean Recruitment Notice for Presale Housing: Approval Timeline and How to Read It',
+    summary_en: 'Explains the official presale recruitment notice in Korea: local approval within 5 days, publication 10 days before applications open, the reading order of key info, eligibility and price tables, and corrected notices.'
+  },
+  {
     id: 529,
     url: 'article_20261222_1_transaction-report-deadline_v2.html',
     category: '정책',
