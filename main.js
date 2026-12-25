@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 531,
+    url: 'article_20261225_1_dividend-claim-deadline_v2.html',
+    category: '투자',
+    title: '배당요구종기 뜻 — 신청 필요 채권자 구분과 임차인 유지 요건',
+    summary: '배당요구종기는 경매 배당에 참여하려는 채권자가 배당요구를 마쳐야 하는 마감일이다. 종기 결정 시점, 배당요구가 필요한 채권자와 필요 없는 채권자의 구분, 임차인이 유지해야 할 요건과 놓쳤을 때의 결과를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-25',
+    title_en: 'Dividend Claim Deadline in Korean Auctions: Who Must Apply and What Tenants Must Maintain',
+    summary_en: 'The dividend claim deadline is the cutoff for creditors to apply for a share of auction proceeds. This guide explains how the deadline is set, which creditors must apply, and what tenants must keep in place.'
+  },
+  {
     id: 530,
     url: 'article_20261223_1_recruit-notice-reading_v2.html',
     category: '분양',
