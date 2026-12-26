@@ -85,6 +85,19 @@ const i18n = {
 
 const articles = [
   {
+    id: 532,
+    url: 'article_20261226_1_japan-acquisition-tax_v2.html',
+    category: '해외',
+    title: '고정자산세 평가액 뜻 — 취득세·등록면허세 계산에 쓰는 과세표준',
+    summary: '일본 부동산취득세와 등록면허세는 실거래가가 아니라 고정자산세 평가액에 세율을 곱해 계산한다. 평가액 확인 위치, 취득세 3%와 등록면허세 1.5~2% 구조, 인지세·건물 소비세, 3,000만 엔 가정 사례를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-26',
+    title_en: 'Fixed Asset Tax Assessed Value Meaning — The Tax Base for Japan Acquisition Tax and Registration License Tax',
+    summary_en: 'Explains how Japan real estate acquisition tax and registration license tax are calculated on the fixed asset tax assessed value rather than the sale price, with the 3 percent and 1.5 to 2 percent rates, stamp duty, consumption tax on buildings and a 30 million yen worked example.'
+  },
+
+  {
     id: 531,
     url: 'article_20261225_1_dividend-claim-deadline_v2.html',
     category: '투자',
