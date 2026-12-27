@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 533,
+    url: 'article_20261227_1_management-fee-items_v2.html',
+    category: '칼럼',
+    title: '관리비 항목 얼마씩 — 공용관리비·개별사용료 구분과 세입자 부담분',
+    summary: '관리비 고지서는 세대가 사용량대로 내는 개별사용료와 단지 전체 비용을 나눠 내는 공용관리비로 나뉜다. 시행령 비목 구분, 장기수선충당금의 별도 징수, 임대차에서 세입자가 부담하는 범위를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-27',
+    title_en: 'Apartment Maintenance Fee Items — Common vs. Individual Charges and the Tenant Share',
+    summary_en: 'A maintenance fee bill splits into common charges shared across the complex and individual usage fees. This explains the statutory fee categories, the separately collected long-term repair reserve, and what tenants typically pay.'
+  },
+  {
     id: 532,
     url: 'article_20261226_1_japan-acquisition-tax_v2.html',
     category: '해외',
