@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 534,
+    url: 'article_20261228_1_housing-price-csi_v2.html',
+    category: '시장동향',
+    title: '주택가격전망 CSI 뜻 — 기준값 100과 12월 106 해석, 매매수급지수와 비교',
+    summary: '주택가격전망 CSI는 한국은행이 소비자에게 1년 후 집값을 물어 만든 기대 지수로, 장기평균 100을 넘으면 상승 전망이 우세하다는 뜻이다. 2026년 12월 106, 전월 대비 12포인트 하락의 의미와 매매수급지수와의 구분을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-28',
+    title_en: 'Housing Price Outlook CSI Explained — Baseline 100, the December 106 Reading, and the Supply-Demand Index',
+    summary_en: 'The Bank of Korea housing price outlook CSI measures consumer expectations for prices one year ahead. A reading above 100 means more households expect increases; December 2026 fell 12 points to 106.'
+  },
+  {
     id: 533,
     url: 'article_20261227_1_management-fee-items_v2.html',
     category: '칼럼',
