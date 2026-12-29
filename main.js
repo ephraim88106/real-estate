@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 535,
+    url: 'article_20261229_1_mutual-benefit-landlord_v2.html',
+    category: '정책',
+    title: '상생임대인 특례 자격 — 거주요건 면제와 직전 계약 대비 5% 증액 범위',
+    summary: '직전 임대 1년 6개월·상생 임대 2년 이상, 임대료 5% 이내 증액이면 1세대 1주택 비과세의 실거주 2년 요건을 면제하는 상생임대인 특례. 2026년 12월 31일 계약 체결 기한과 신설 양도기한, 5% 계산 예시를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-29',
+    title_en: 'Good Landlord Tax Exemption: Waiving the Residency Requirement with a 5% Rent Cap',
+    summary_en: 'Landlords who keep rent increases within 5% and lease for the required periods can skip the two-year residency test for one-home capital gains tax exemption. Covers the Dec 31, 2026 contract deadline, the new sale deadline and a 5% calculation example.'
+  },
+  {
     id: 534,
     url: 'article_20261228_1_housing-price-csi_v2.html',
     category: '시장동향',
