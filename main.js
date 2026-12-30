@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 536,
+    url: 'article_20261230_1_late-presale_v2.html',
+    category: '분양',
+    title: '후분양 뜻 — 공정률 80% 시점과 선분양 대금 납부 구분',
+    summary: '후분양은 공사가 상당히 진행된 뒤 입주자를 모집하는 방식이다. 보도되는 공정률 80%(공공 60%) 구분, 분양보증과의 관계, 선분양과 다른 대금 납부 구조, 입주자모집공고에서 확인할 항목을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-30',
+    title_en: 'Post-Construction Presale: The 80% Completion Point and How Payments Differ from Off-Plan Sales',
+    summary_en: 'Explains how late presale differs from off-plan sales, the reported 80% completion threshold (60% for public housing), the role of presale guarantees and what to check in the sales notice.'
+  },
+  {
     id: 535,
     url: 'article_20261229_1_mutual-benefit-landlord_v2.html',
     category: '정책',
