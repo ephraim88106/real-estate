@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 537,
+    url: 'article_20261231_1_transfer-notice_v2.html',
+    category: '재개발',
+    title: '이전고시 뜻 — 소유권 취득 시점과 청산금 정산, 등기 촉탁 전 제한',
+    summary: '이전고시는 정비사업 준공인가와 공사완료 고시 뒤 새 대지·건축물의 소유권을 조합원에게 넘기는 절차다. 소유권 취득 시점, 등기 촉탁, 청산금 징수·교부와 소멸시효, 입주와의 차이를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2026-12-31',
+    title_en: 'Transfer Notice (Ijeon Gosi) in Korean Redevelopment — Ownership Timing and Settlement Payments',
+    summary_en: 'Explains when ownership of new lots and buildings passes to association members after completion approval, how title registration and settlement payments work, and how this differs from move-in.'
+  },
+  {
     id: 536,
     url: 'article_20261230_1_late-presale_v2.html',
     category: '분양',
