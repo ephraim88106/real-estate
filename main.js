@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 538,
+    url: 'article_20270101_1_auction-price-reduction_v2.html',
+    category: '투자',
+    title: '유찰 저감률 뜻 — 20%·30% 차이와 유찰 횟수별 최저매각가 변화',
+    summary: '경매에서 유찰이 나면 최저매각가격이 20% 또는 30% 낮아진 채 새 매각기일이 잡힌다. 누적 저감 계산, 법원별 차이 확인법, 입찰보증금과 낮아진 가격에 숨은 권리 위험을 해설한다.',
+    image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2027-01-01',
+    title_en: 'Auction Price Reduction Rate: 20% vs 30% and Minimum Bid by Failed Round',
+    summary_en: 'After a failed auction round, the minimum sale price drops by 20% or 30% and a new date is set. Covers cumulative reduction math, court differences, bid deposits and hidden rights risk.'
+  },
+  {
     id: 537,
     url: 'article_20261231_1_transfer-notice_v2.html',
     category: '재개발',
