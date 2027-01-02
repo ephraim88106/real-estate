@@ -85,6 +85,18 @@ const i18n = {
 
 const articles = [
   {
+    id: 539,
+    url: 'article_20270102_1_dubai-purchase-cost_v2.html',
+    category: '해외',
+    title: '두바이 매입 비용 — DLD 등록비 4%와 중개수수료·신탁사무소 수수료 구분',
+    summary: '두바이에서 집을 살 때 내는 돈은 집값만이 아니다. 두바이토지국(DLD) 등록비 4%, 중개수수료 2%와 부가세, 신탁사무소 수수료, 분양 단계의 Oqood 등록까지 항목별 부담 주체와 계산 예를 해설한다.',
+    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80',
+    author: '부동산인사이트 편집팀',
+    date: '2027-01-02',
+    title_en: 'Dubai Home Purchase Costs: 4% DLD Registration Fee, Agent Commission and Trustee Office Fees',
+    summary_en: 'Buying in Dubai costs more than the price. This explains the 4% Dubai Land Department fee, 2% agent commission plus VAT, trustee office fees and off-plan Oqood registration, with worked examples.'
+  },
+  {
     id: 538,
     url: 'article_20270101_1_auction-price-reduction_v2.html',
     category: '투자',
